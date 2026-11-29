@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="muted">
+  Signed in as <b>{{ user.name }}</b> · access: {{ user.companies | join(", ") }} ·
+  <a href="{{ url_for('new_conversation') }}">New conversation</a> ·
+  <a href="{{ url_for('logout') }}">Log out</a>
+</p>
+<h1>Ask about the earnings calls</h1>
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+<form method="post" class="row">
+  <select name="company" title="Limit the search to one company">
+    <option value="">All my companies</option>
+    {% for c in user.companies %}
+    <option value="{{ c }}" {% if c == selected %}selected{% endif %}>{{ c }}</option>
+    {% endfor %}
+  </select>
+  <input name="query" placeholder="e.g. What did the CFO say about margins in Q2 FY26?" required autofocus>
+  <button type="submit">Ask</button>
+</form>
+<p class="muted">Answers can take a few seconds.</p>
+
+{% for m in history | reverse %}
+<div class="msg">
+  <div class="q">{{ m.q }}</div>
+  <div class="a">{{ m.a }}</div>
+  {% if m.sources %}
+  <details><summary>Sources ({{ m.sources | length }})</summary>
+    <ul>{% for s in m.sources %}<li>{{ s }}</li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+</div>
+{% else %}
+<p class="muted">No questions yet.</p>
+{% endfor %}
+{% endblock %}

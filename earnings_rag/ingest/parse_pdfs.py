@@ -4,6 +4,8 @@ import re
 
 import pymupdf
 
+from earnings_rag.paths import PARSED_DIR, RAW_DIR
+
 
 def is_table_border(line):
     """Detect ASCII table borders such as +------+--------+."""
@@ -176,14 +178,14 @@ def remove_txt_in_icons(txt):
     txt = re.sub(r'----- Start of picture text -----.*?----- End of picture text -----', '', txt, flags=re.DOTALL)
     return txt
 
-pdf_folder_path = "company_data"
-json_folder_path = "parsed_pdf_data"
+pdf_folder_path = RAW_DIR
+json_folder_path = PARSED_DIR
 for folder in os.listdir(pdf_folder_path):
     if not os.path.exists(os.path.join(json_folder_path,folder)):
         os.mkdir(os.path.join(json_folder_path,folder))
     for pdf_file in os.listdir(os.path.join(pdf_folder_path, folder)):
         pdf_path = os.path.join(pdf_folder_path, folder, pdf_file)
-        json_path = f"{os.path.join(json_folder_path, folder, pdf_file).rstrip('.pdf')}.json"
+        json_path = f"{os.path.join(json_folder_path, folder, pdf_file).removesuffix('.pdf')}.json"
         if not os.path.exists(json_path):
 
             doc = pymupdf.open(pdf_path)

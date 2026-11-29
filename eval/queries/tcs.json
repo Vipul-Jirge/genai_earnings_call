@@ -1,0 +1,819 @@
+{
+  "run_mode": "cross_document",
+  "queries": [
+    {
+      "query_id": "cross_q01",
+      "query": "How did TCS's total employee headcount and LTM attrition rate evolve quarter by\nquarter from the end of FY25 through Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "TCS's total\nheadcount stood at 607,979 at the end of Q4 FY25, rose to 613,069 in Q1 FY26,\ndeclined to 593,314 in Q2 FY26, and fell further to 582,163 by the end of Q3\nFY26. LTM attrition was stable at 13.3% at the end of FY25, increased by 50 bps\nsequentially to 13.8% in IT services in Q1 FY26, was not explicitly reported in\nthe Q2 FY26 transcript, and stood at 13.5% (LTM voluntary attrition in IT\nservices, up 20 bps sequentially) in Q3 FY26.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY25_Q4_004",
+          "grade": 2,
+          "quote": "Our workforce at the end of\nFY '25 was 607,979 .",
+          "reason": "Provides FY25 closing workforce of 607,979 and\nstates LTM attrition was stable at 13.3%."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_006",
+          "grade": 2,
+          "quote": "Our LTM attrition in IT services was at 13.8% at the end\nof Q1, up 50 bps sequentially.",
+          "reason": "Reports Q1 FY26 closing headcount\nof 613,069 and LTM IT services attrition of 13.8%."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_016",
+          "grade": 2,
+          "quote": "TCS’ global workforce at the close of\nQ2FY26 stands at 593,314.",
+          "reason": "Provides Q2 FY26 closing global headcount\nof 593,314."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_010",
+          "grade": 2,
+          "quote": "At the\nend of Q3FY26, our global headcount stands at 582,163",
+          "reason": "Provides Q3\nFY26 closing global headcount of 582,163 and LTM voluntary IT services attrition\nof 13.5%."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q2_054",
+          "quote": "The 20,000 net head count decline is a factor of voluntary and involuntary\nattrition.",
+          "reason": "Discusses the ~20,000 net headcount drop in Q2 FY26\nrather than the closing headcount or LTM attrition rate."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_041",
+          "quote": "And in this quarter, we released\napproximately 1,800 people with all the due care",
+          "reason": "Gives\nrestructuring releases in Q3 FY26 rather than total headcount or LTM attrition."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_055",
+          "quote": "But considering we have\nattritiontrending upwards of 13%, why would we carry this capacity?",
+          "reason": "Analyst question making a rough reference to attrition above 13% without exact\nheadcount or official LTM metrics."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q02",
+      "query": "How did TCS's approach to FY26 annual salary increments change between Q4 FY25\nand Q3 FY26, and what operating margin impact did those hikes have when\nimplemented?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "In Q4 FY25, CHRO Milind Lakkad\nexplained that FY26 wage hikes were deferred due to macroeconomic uncertainty\nuntil greater clarity emerged. In Q2 FY26, TCS rolled out wage hikes for\nover 80% of its workforce effective September 1; the 1-month increment impact in\nQ2 combined with higher Quarterly Variable Allowance (QVA) weighed on Q2\noperating margins by 70 bps. In Q3 FY26, the full-quarter impact of those wage\nincreases created a 50 bps negative operating margin impact.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY25_Q4_023",
+          "grade": 2,
+          "quote": "Once\nclarity emerges and then we will decide, when do we carry out these wage\nhikes.",
+          "reason": "Explains in Q4 FY25 that FY26 wage hikes are being held back\nuntil macro uncertainty clears."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_010",
+          "grade": 2,
+          "quote": "This increment combined with additional Quarterly Variable Allowance\n(QVA) impacted our margins by 70bps",
+          "reason": "Discloses rollout for 80% of\nworkforce and 70 bps Q2 margin impact from increments plus QVA."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_016",
+          "grade": 2,
+          "quote": "In Quarter 2, we announced\na wage hike for over 80% of our workforce with effect from September 1st .",
+          "reason": "Confirms the effective date of September 1 for the over-80% workforce\nwage hike."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_065",
+          "grade": 2,
+          "quote": "The wage\nhike was in Q2 for 1 month; it will be for the full quarter next quarter.",
+          "reason": "Clarifies Q2 captured only 1 month of the wage hike and Q3 would\nabsorb the full-quarter impact."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_007",
+          "grade": 2,
+          "quote": "Full quarter impact of the wage increases announced last quarter had a\nnegative impact of 50 basis points.",
+          "reason": "Quantifies the full-quarter\nwage hike margin headwind in Q3 FY26 at 50 bps."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_022",
+          "grade": 1,
+          "quote": "I think that along with the wage hike\ndeferrals seems to be conflicting signals.",
+          "reason": "Analyst question\nprompting management's Q4 FY25 explanation of the FY26 wage hike deferral."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY25_Q4_003",
+          "quote": "we had\na 200-basis point headwind resulting from annual wage increases and other\ntactical interventions",
+          "reason": "Reports the 200 bps margin headwind from\nFY25 annual wage increases rather than FY26 increments."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_055",
+          "quote": "considering we will have BSNL headwinds coming\nin 2Q as well as the potential wage hikes",
+          "reason": "Analyst speculation about\npotential future wage hikes in Q1 FY26 without any rollout decision or margin\nimpact."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_048",
+          "quote": "a similar like-to-like\nincrease in employee costs. And this includes, as you rightly called out, not\njust the hiring, we have given additional QVA.",
+          "reason": "Discusses Q1 FY26\nemployee cost increases from hiring and QVA, prior to the FY26 annual wage hike\nrollout."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q03",
+      "query": "How did TCS's pool of\nemployees possessing higher-order AI skills expand between Q1 FY26 and Q3\nFY26?",
+      "query_type": "cross_document",
+      "difficulty": "easy",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "TCS's workforce with higher-order AI skills grew\nfrom 114,000 associates at the end of Q1 FY26 to nearly 160,000 associates in Q2\nFY26, and further expanded to over 217,000 employees in Q3 FY26 (a 3x increase\nyear-on-year).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY26_Q1_006",
+          "grade": 2,
+          "quote": "It is gratifying to note that TCS now has 114,000 people\nwith higher order AI skills.",
+          "reason": "Provides Q1 FY26 count of 114,000\nemployees with higher-order AI skills."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_013",
+          "grade": 2,
+          "quote": "we now have close to 160,000 associates at higher order AI\nskills.",
+          "reason": "Provides Q2 FY26 count of close to 160,000 associates with\nhigher-order AI skills."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_010",
+          "grade": 2,
+          "quote": "We now have 217,000+ employees with higher order skills in AI, which\nis a 3X increase over last year.",
+          "reason": "Provides Q3 FY26 count of 217,000+\nemployees with higher-order AI skills."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY25_Q4_004",
+          "quote": "The associates have clocked 56 million learning\nhours and acquired 5.2 million competencies in FY '25 .",
+          "reason": "Reports\ntotal FY25 learning hours and competencies rather than higher-order AI employee\nheadcount."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_060",
+          "quote": "the percentage of\nhires we have in digital is 40% compared to 17% last year.",
+          "reason": "Reports\ndigital trainee hiring mix and lateral high-end skill share rather than total\nhigher-order AI workforce."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_009",
+          "quote": "26\nteams reached the finals, which were conducted in Q3, generating more than 15\npatentable solutions .",
+          "reason": "Describes internal AI hackathon\nparticipation and patentable outputs rather than higher-order AI headcount."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q04",
+      "query": "What was TCS's FY25 international\nrevenue growth baseline, and how did management's FY26 international revenue\noutlook evolve across Q4 FY25, Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "In Q4 FY25, CEO K Krithivasan clarified that management's\nexpectation of FY26 being stronger than FY25 applied to the international\nbusiness. In Q1 FY26, he reiterated confidence that international markets would\noutperform FY25 (clarified by CFO Samir Seksaria as a constant-currency\ncomparison), while calling overall company growth a 'high bar to cross.' In Q2\nFY26, management reiterated the outlook and Seksaria disclosed that the FY25\ninternational growth baseline was approximately 70 bps in constant currency. By\nQ3 FY26, with one quarter remaining, Krithivasan described beating FY25\ninternational growth as an ongoing 'aspiration' that TCS was optimistic about\nand taking every step to achieve.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY25_Q4_029",
+          "grade": 2,
+          "quote": "Ankur, it is for international\nbusiness. We believe, FY’26 will be stronger than FY'25.",
+          "reason": "Clarifies\nin Q4 FY25 that the expectation of a stronger FY26 applies to the international\nbusiness."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_022",
+          "grade": 2,
+          "quote": "at this\ntime we are confident the international market will do better in FY '26 than FY\n'25.",
+          "reason": "Reaffirms confidence in FY26 international outperformance\nwhile noting overall company growth is a high bar."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_032",
+          "grade": 2,
+          "quote": "Constant currency terms. Like-to-like\nthe international revenue to international revenue,",
+          "reason": "Clarifies the\nFY26 vs FY25 international revenue comparison is in constant currency terms."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_008",
+          "grade": 2,
+          "quote": "we see FY26 International\nrevenue growth to be better than last fiscal year.",
+          "reason": "Reiterates the\nFY26 international growth outlook in Q2 FY26 prepared remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_052",
+          "grade": 2,
+          "quote": "It was about 70 basis points,",
+          "reason": "Discloses the FY25 comparable international revenue growth baseline\nof ~70 bps."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_053",
+          "grade": 2,
+          "quote": "and it is\nin constant currency terms",
+          "reason": "Confirms the 70 bps FY25 international\ngrowth baseline is in constant currency terms."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_102",
+          "grade": 2,
+          "quote": "We reiterate our outlook for FY26\nInternational Revenue growth being better than last year.",
+          "reason": "Reiterates the FY26 international revenue outlook in Q2 FY26 closing remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_030",
+          "grade": 2,
+          "quote": "We are taking every\nstep to ensure that we grow better than FY '25 in FY '26 in the international\nmarket.",
+          "reason": "Frames exceeding FY25 international growth as an aspiration\nwith one quarter remaining in Q3 FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_044",
+          "grade": 2,
+          "quote": "I think as far as international revenue in Q4 is\nconcerned, we are optimistic",
+          "reason": "Reiterates optimism around achieving\nthe aspiration of international revenue growth better than FY25."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_028",
+          "grade": 1,
+          "quote": "Is that for the whole\nbusiness or is that only for the international business?",
+          "reason": "Analyst\nquestion prompting the Q4 FY25 clarification between whole business and\ninternational business."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_021",
+          "grade": 1,
+          "quote": "are you still reiterating that FY '26 will be better than FY '25 at\nthe overall company level",
+          "reason": "Analyst question prompting the Q1 FY26\ninternational vs overall company distinction."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_051",
+          "grade": 1,
+          "quote": "just wanted to clarify if this is in\nconstant currency terms, USD terms?",
+          "reason": "Analyst question prompting\ndisclosure of the FY25 70 bps constant currency baseline."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_029",
+          "grade": 1,
+          "quote": "you had mentioned that we are looking\nto report a higher growth in the developed markets this year.",
+          "reason": "Analyst question asking whether the developed/international market outlook\nremains achievable in Q3 FY26."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY25_Q4_003",
+          "quote": "For the full year, our revenue was $30.2 billion ,\na year-on-year growth of 4.2% in constant currency.",
+          "reason": "Reports total\ncompany FY25 revenue growth of 4.2% CC rather than the 70 bps international-only\nbaseline."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_006",
+          "quote": "Our International\nservices revenues grew by 0.4% sequentially in constant currency.",
+          "reason": "Reports Q3 FY26 sequential international growth rather than the full-year FY26\nvs FY25 outlook."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_005",
+          "quote": "And in constant\ncurrency terms, our revenue declined 3.1%, on a Y-o-Y basis.",
+          "reason": "Reports Q1 FY26 overall company YoY CC revenue decline rather than the\nfull-year international outlook."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q05",
+      "query": "How did TCS's Sovereign AI data center plans evolve from Q2 FY26 to Q3 FY26\nregarding capacity and capex estimates, funding partnerships, operating model,\nand timeline to revenue?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "In Q2 FY26, TCS's Board\napproved a new subsidiary to build up to 1 GW of Sovereign AI data center\ncapacity in India over 5 to 7 years (uniformly phased over roughly 6 years),\nwith estimated capex of ~$1 billion per 150 MW funded via equity, debt, and\nexternal finance partners. Management specified it will operate on a passive\nco-location basis (clients bring compute and storage) with first revenue\nexpected in 18 to 24 months. In Q3 FY26, TCS announced a $1 billion equity\npartnership with TPG for the GW-scale buildout and clarified it will first\nannounce an anchor customer before executing an ~18-month buildout prior to\nrevenue kicking in.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY26_Q2_017",
+          "grade": 2,
+          "quote": "creation of a TCS Subsidiary that will focus on building a\nSovereign AI datacenter with a capacity of up to 1 Giga Watt.",
+          "reason": "Announces Board approval of the Sovereign AI data center subsidiary with up\nto 1 GW capacity."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_020",
+          "grade": 2,
+          "quote": "every 150-megawatt will require a capex of about $1 billion.",
+          "reason": "Details the 5-7 year buildout horizon, ~$1B per 150 MW capex,\nequity/debt/partner funding, and passive model."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_027",
+          "grade": 2,
+          "quote": "It would be about 18 to 24 months, when\nthe first revenue starts kicking in",
+          "reason": "States talks with multiple\nfinance partners and an 18-24 month timeline for first revenue."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_029",
+          "grade": 2,
+          "quote": "On a co-location basis.",
+          "reason": "Confirms the data center operating model is co-location."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_072",
+          "grade": 2,
+          "quote": "Yes, definitely, it will be\npartially by partners, partly by us. And at this time we told you it's about 5\nto 7 years",
+          "reason": "Clarifies capex is shared between TCS and partners and\nphased uniformly over ~6 years."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_012",
+          "grade": 2,
+          "quote": "During the quarter, we announced a US$1 billion equity partnership\nwith TPG, a leading global alternative asset management firm",
+          "reason": "Discloses the $1 billion equity partnership with TPG in Q3 FY26 for the\nGW-scale data center buildout."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_061",
+          "grade": 2,
+          "quote": "we would be first announcing an anchor customer and basis the\nrequirements of the anchor customer, we are going to do the build-out.",
+          "reason": "Explains in Q3 FY26 that build-out follows announcing an anchor\ncustomer and takes ~18 months until revenue starts."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_028",
+          "grade": 1,
+          "quote": "provide it on a cloud service provider\nbasis or a co-location basis or just on a managed services basis?",
+          "reason": "Analyst question defining the operating model options answered in the next\nchunk."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q2_038",
+          "quote": "Our\ncalculation shows that we have only 1.2 gigawatt of capacity in the country.",
+          "reason": "Explains India's overall data center supply-demand gap (1.2 GW vs 5-6\nGW committed) rather than TCS's capex, partners, or timeline."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_060",
+          "quote": "The ROE of this new business, as you all rightly\nidentified, that's capital-intensive and will be low.",
+          "reason": "Discusses the\ncapital-intensive nature and low standalone ROE of the data center subsidiary\nrather than funding structure or timeline."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_010",
+          "quote": "expand our already vast pan-India footprint further in both Tier-1 and\nTier-2 cities to the tune of about 50,000 seats",
+          "reason": "Covers TCS's\nregular office seating and innovation center capex rather than the Sovereign AI\ndata center subsidiary."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q06",
+      "query": "How did the\nstatus and revenue contribution of TCS's BSNL engagement change from Q4 FY25\nthrough Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "In Q4 FY25, management acknowledged\ninvestor concerns about replacing BSNL revenue as the initial deployment wound\ndown. In Q1 FY26, TCS noted the successful completion of the large program of\nnational importance in the prior quarter, disclosed that it had received an\nadvance Purchase Order for Phase 2 (not yet included in TCV) while awaiting\ncircle-wise POs, and cautioned that Phase 2 execution would slightly impact the\nrevenue mix as a margin headwind. In Q2 FY26, CFO Samir Seksaria reported that\nBSNL revenue remained flat sequentially, and in Q3 FY26, CEO K Krithivasan\nstated that BSNL revenue was very similar to Q2 with no Phase 2 pickup expected\nuntil the formal final PO is received.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY25_Q4_029",
+          "grade": 2,
+          "quote": "I think you guys are all worried about\nhow the BSNL revenue is going to be replaced.",
+          "reason": "Addresses in Q4 FY25\nthe need to replace BSNL revenue domestically and internationally."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_004",
+          "grade": 2,
+          "quote": "successful completion of a\nvery large strategic program of national importance last quarter.",
+          "reason": "Attributes Q1 FY26 headline revenue comparison context to completing the large\nnational-importance program in Q4 FY25."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_042",
+          "grade": 2,
+          "quote": "as we start delivering the second phase of the BSNL order,\nthe revenue mix might get slightly impacted.",
+          "reason": "Notes Phase 2 BSNL\ndelivery will be a slight margin headwind through revenue mix."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_056",
+          "grade": 2,
+          "quote": "on the BSNL deal, we just received an\nadvance Purchase Order. So this is not in the TCV yet. We are awaiting\ncirclewise POs.",
+          "reason": "Clarifies only an advance PO was received in Q1\nFY26, excluded from TCV until circle-wise POs arrive."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_088",
+          "grade": 2,
+          "quote": "crores BSNL this quarter has remained\nflat",
+          "reason": "States BSNL revenue remained flat sequentially in Q2 FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_040",
+          "grade": 2,
+          "quote": "unless formal final PO is\nreceived, we don't expect the revenue pickup in BSNL (for the 2nd phase)",
+          "reason": "Reports Q3 FY26 BSNL revenue was similar to Q2 and Phase 2 pickup\nawaits the formal final PO."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_055",
+          "grade": 1,
+          "quote": "The first question was around the new BSNL order we received in May.\nWhen do we expect this to ramp up?",
+          "reason": "Analyst question asking about\nthe May BSNL order ramp-up timeline."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q1_058",
+          "quote": "There was a significant third-party component\nsitting in the revenue till last quarter.",
+          "reason": "Explains Q4 vs Q1 revenue\nmix and employee cost percentage comparability without addressing BSNL status or\nPhase 2."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_087",
+          "quote": "The increase of the\nequipment and software expenses this quarter has been about ₹ 250",
+          "reason": "Attributes Q2 sequential equipment/software expense increase (~₹250 crore)\nseparately from BSNL being flat."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_005",
+          "quote": "we are proud to successfully deliver a Nation-building transformation\nengagement in our Growth Markets.",
+          "reason": "Makes only a passing reference to\na nation-building engagement in prepared remarks without addressing BSNL revenue\ntransition."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q07",
+      "query": "What did TCS disclose\nin Q2 FY26 and Q3 FY26 regarding its workforce restructuring exercise, including\nthe estimated scope, employees released each quarter, continuation into Q4 FY26,\nand the Q2 FY26 severance provision?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "In Q2 FY26,\nCHRO Sudeep Kunnumal disclosed that TCS had estimated approximately 2% of its\nworkforce for restructuring and was midway through, having released 1%\n(primarily mid- and senior-level employees with skill and capability mismatches\nwho could not be redeployed), while providing ₹1,135 crore in one-time\nseverance. CEO K Krithivasan added the exercise would continue throughout the\nyear. In Q3 FY26, TCS recognized further severance-related expenses among its\none-off items, and Kunnumal reported releasing approximately 1,800 employees in\nQ3 while confirming the review and release process would continue into Q4 FY26\nwithout chasing a fixed target number.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY26_Q2_016",
+          "grade": 2,
+          "quote": "We have released 1% of our workforce,\nmainly mid and senior level with skill and capability mismatch.",
+          "reason": "Discloses the 1% mid/senior workforce release and the ₹1,135 crore severance\nprovision in Q2 FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_035",
+          "grade": 2,
+          "quote": "The second question on the charges we had taken as severance. As we explained\nbefore, we would be continuing this exercise throughout the year.",
+          "reason": "Confirms the restructuring and severance exercise will continue through the\nrest of FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_054",
+          "grade": 2,
+          "quote": "as we\nannounced again the 2 percent, we are midway, so we have done approximately 1\npercent of it.",
+          "reason": "Links the 1% release to the ~2% total estimate and\nstates TCS is not chasing a strict target."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_056",
+          "grade": 2,
+          "quote": "We estimate it to be approximately 2%. We are currently\nat 1%, and we will continue to evaluate people",
+          "reason": "Reiterates the ~2%\nestimate and ongoing redeployment evaluation."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_007",
+          "grade": 2,
+          "quote": "These exceptional items relate to\nseverancerelated expenses, legal provisions, and the impact of changes in India\nwage code.",
+          "reason": "Notes Q3 FY26 exceptional items continued to include\nseverance-related expenses."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_041",
+          "grade": 2,
+          "quote": "And in this quarter, we released approximately 1,800 people with all\nthe due care and compliance to all the laws of the land.",
+          "reason": "Discloses\n~1,800 employees released in Q3 FY26 and continuation into Q4 FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_039",
+          "grade": 1,
+          "quote": "The second is, do you think\nthe restructuring costs are largely over?",
+          "reason": "Analyst question\nprompting the Q3 FY26 restructuring update."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q3_034",
+          "quote": "We have made an assessment and made a\nprovision of ₹ 2,128 crores.",
+          "reason": "Covers the ₹2,128 crore exceptional\nprovision for India's new labor code (gratuity and leave) rather than workforce\nrestructuring."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_006",
+          "quote": "Our workforce at\nthe end of the first quarter was 613,069 .",
+          "reason": "Reports Q1 FY26\nworkforce metrics prior to the restructuring announcement."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_011",
+          "quote": "This quarter, workforce restructuring continued,\nwith major layoffs among top clients.",
+          "reason": "Refers to layoffs at TCS's\ntop technology clients rather than TCS's own internal restructuring."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q08",
+      "query": "How did TCS's quarterly operating margin move\nfrom Q4 FY25 through Q3 FY26, and how did CFO Samir Seksaria describe TCS's\nmedium-term margin target band across those calls?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "TCS's operating margin stood at 24.2% in Q4 FY25 (down 30\nbps sequentially), improved by 30 bps sequentially to 24.5% in Q1 FY26, rose\nanother 70 bps sequentially to 25.2% in Q2 FY26 (excluding one-time severance),\nand remained stable at 25.2% in Q3 FY26 (excluding one-off items). Across those\ncalls, CFO Samir Seksaria consistently affirmed TCS's aspiration to move closer\nto 26% and return to its 26% to 28% aspirational operating margin band.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY25_Q4_003",
+          "grade": 2,
+          "quote": "Our\nQ4 operating margin stood at 24.2%, reflecting a sequential decline of 30 basis\npoints .",
+          "reason": "Reports Q4 FY25 operating margin of 24.2%."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_053",
+          "grade": 2,
+          "quote": "our aspiration for revenue\ngrowth with profitability and operating margins getting closer to 26% still\nremains.",
+          "reason": "Affirms TCS's operating margin aspiration of getting\ncloser to 26% in Q4 FY25."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_004",
+          "grade": 2,
+          "quote": "Our operating margin was 24.5% and the net margin was 20.1%.",
+          "reason": "States Q1 FY26 operating margin of 24.5% in CEO opening remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_005",
+          "grade": 2,
+          "quote": "Our Q1 operating margin\nstood at 24.5%, reflecting a sequential improvement of 30 basis points.",
+          "reason": "Reports Q1 FY26 operating margin of 24.5% and +30 bps sequential\nimprovement."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_083",
+          "grade": 2,
+          "quote": "our\nrevenue declined by 3.1% year-on-year in constant currency with an operating\nmargin of 24.5%",
+          "reason": "Restates Q1 FY26 operating margin of 24.5% in\nclosing remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_010",
+          "grade": 2,
+          "quote": "Our\nQ2 operating margin stood at 25.2% , reflecting a sequential improvement of 70\nbasis points.",
+          "reason": "Reports Q2 FY26 operating margin of 25.2%\n(ex-severance) and cites the 26-28% aspirational band."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_065",
+          "grade": 2,
+          "quote": "We will continue our journey towards\nour aspirational band of getting closer to 26%.",
+          "reason": "Reiterates the goal\nof moving closer to 26% in Q2 FY26 Q&A."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_102",
+          "grade": 2,
+          "quote": "In Q2 FY26, our Revenue grew 0.8% sequentially in constant\ncurrency, with an operating margin of 25.2%",
+          "reason": "Restates Q2 FY26\noperating margin of 25.2% in closing remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_006",
+          "grade": 2,
+          "quote": "Our Q3 operating margins stood at 25.2%\n, remaining stable sequentially. This excludes one-offs.",
+          "reason": "Reports Q3\nFY26 operating margin of 25.2% (ex-one-offs) in CEO remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_007",
+          "grade": 2,
+          "quote": "All of the above resulted in a stable\noperating margin of 25.2%.",
+          "reason": "Confirms Q3 FY26 operating margin\nof 25.2% in CFO remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_032",
+          "grade": 2,
+          "quote": "we want to inch closer to our 26% to 28% band and we'll make all\nefforts to climb towards 26%.",
+          "reason": "Reaffirms the 26% to 28% aspirational\nband and effort to climb toward 26% in Q3 FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_063",
+          "grade": 2,
+          "quote": "In Q3 FY26, our Revenue grew 0.8%\nsequentially in constant currency , with an operating margin of 25.2%",
+          "reason": "Restates Q3 FY26 operating margin of 25.2% in closing remarks."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY25_Q4_002",
+          "quote": "Our financial\nyear 2025 revenue grew by 4.2% in constant currency. Our operating margin for\nthe year came in at 24.3%.",
+          "reason": "Gives full-year FY25 operating margin\nof 24.3% rather than Q4 FY25's 24.2% or the target band."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_030",
+          "quote": "A good comparison would be the year-on-year margin.\nAnd yes, it's 20 basis points down on a year-on-year basis.",
+          "reason": "Discusses Q1 FY26 year-on-year margin movement (-20 bps) without stating the\nquarterly margin percentage or target band."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_034",
+          "quote": "We expect the ongoing impact to be minimal, around 10 to 15 basis\npoints.",
+          "reason": "Discusses the ongoing 10-15 bps margin impact of the new\nlabor code rather than reported operating margin or target band."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q09",
+      "query": "How did TCS's quarterly Total Contract Value\n(TCV), as well as the specific deal contributions from BFSI and North America,\ncompare across Q4 FY25, Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "easy",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "TCS's overall TCV was a record $12.2 billion in Q4 FY25\n(North America $6.8B, BFSI $4B), $9.4 billion (cited as $9.44 billion in closing\nremarks) in Q1 FY26 (North America $4.4B, BFSI $2.5B), $10 billion in Q2 FY26\n(North America $4.3B, BFSI $3.2B), and $9.3 billion in Q3 FY26 (North America\n$4.9B, BFSI $3.8B).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY25_Q4_002",
+          "grade": 2,
+          "quote": "North America TCV reached an all-time high of $6.8 billion\n. BFSI TCV was $4 billion",
+          "reason": "Provides Q4 FY25 total TCV ($12.2B),\nNorth America TCV ($6.8B), and BFSI TCV ($4B)."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_076",
+          "grade": 2,
+          "quote": "We are pleased with the strong TCV of\n$ 12.2 billion in Q4",
+          "reason": "Restates Q4 FY25 total TCV of $12.2 billion in\nclosing remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_004",
+          "grade": 2,
+          "quote": "Our\ntotal value of contracts signed in Q1 FY26 was $9.4 billion , up 13.2%\nyear-on-year .",
+          "reason": "States Q1 FY26 total TCV of $9.4 billion in opening\nremarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_014",
+          "grade": 2,
+          "quote": "North\nAmerica TCV was $4.4 billion . BFSI TCV was $2.5 billion",
+          "reason": "Provides\nQ1 FY26 total TCV ($9.4B), North America TCV ($4.4B), and BFSI TCV ($2.5B)."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_083",
+          "grade": 2,
+          "quote": "Our TCV was robust at\nUS$9.44 billion in Q1.",
+          "reason": "Provides the more precise $9.44 billion Q1\nFY26 TCV figure in closing remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_008",
+          "grade": 2,
+          "quote": "BFSI TCV was $3.2 billion , and Consumer Business Group\ncontributed $1.8 billion . North America TCV was $4.3 billion .",
+          "reason": "Provides Q2 FY26 total TCV ($10B), BFSI TCV ($3.2B), and North America TCV\n($4.3B)."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_102",
+          "grade": 2,
+          "quote": "Our TCV was\nrobust, at $10 billion in Q2, which grew 16% YoY",
+          "reason": "Restates Q2 FY26\ntotal TCV of $10 billion in closing remarks."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_006",
+          "grade": 2,
+          "quote": "We achieved an overall TCV of US$9.3\nbillion . BFSI TCV was at US $3.8 billion",
+          "reason": "Provides Q3 FY26 total\nTCV ($9.3B), BFSI TCV ($3.8B), and North America TCV ($4.9B)."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_011",
+          "grade": 2,
+          "quote": "BFSI achieved an overall TCV of\nUS3.8 billion , up by US 600 million QoQ and YoY .",
+          "reason": "Restates Q3 FY26\nBFSI TCV of $3.8 billion and sequential/YoY comparison."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_063",
+          "grade": 2,
+          "quote": "Our TCV was strong, at US$9.3 billion ,\nincluding a mega deal win.",
+          "reason": "Restates Q3 FY26 total TCV of $9.3\nbillion in closing remarks."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q3_044",
+          "quote": "so far in the first three quarters, our order book\nis in the range of about US$28 billion to US$29 billion.",
+          "reason": "Gives\ncumulative 9M FY26 and projected full-year TCV rather than individual quarterly\nfigures."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_060",
+          "quote": "if I look at the deal\nwins, on a trailing 12 months, BFSI deal wins seem to be up 12%.",
+          "reason": "Analyst question citing trailing 12-month BFSI deal growth rather than\nquarterly BFSI TCV."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_014",
+          "quote": "This is\ndespite the 8% decline in the full year bookings and some macro deterioration",
+          "reason": "Analyst question referencing an 8% decline in full-year FY25 bookings\nrather than quarterly TCV."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q10",
+      "query": "How did\nTCS expand its Salesforce consulting capabilities through acquisitions across Q2\nFY26 and Q3 FY26, and what did management say about its capital payout policy in\nrelation to pursuing more M&A?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "In Q2 FY26, TCS announced\nthe acquisition of ListEngage, a leader in marketing tech and Salesforce. In Q3\nFY26, TCS announced the acquisition of Coastal Cloud in the U.S. (pending\nregulatory approval) to strengthen Salesforce and AI consulting; combined with\nListEngage, this positioned TCS among the top 5 global Salesforce consultants,\nadding over 500 experts and 3,400 certifications. Regarding capital allocation,\nmanagement stated across both Q2 and Q3 that its payout policy remains\nunchanged—returning substantial free cash flow (80% to 100%) to\nshareholders—though CEO K Krithivasan noted in Q2 that TCS is actively pursuing\nmore acquisitions and would be upfront if a huge acquisition impacted cash flow\npayouts.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "tcs_FY26_Q2_009",
+          "grade": 2,
+          "quote": "stepping up our efforts in M&A, and foray into new business ventures.\nYou would have seen the Press Release earlier for ListEngage",
+          "reason": "Links\nthe stepped-up M&A strategy to the ListEngage acquisition in Q2 FY26."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_010",
+          "grade": 2,
+          "quote": "Our capital allocation\npolicy remains unchanged. We continue to prioritize the return of substantial\nfree cash flow back to shareholders.",
+          "reason": "States in Q2 FY26 that the\ncapital allocation policy to return substantial FCF remains unchanged."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_017",
+          "grade": 2,
+          "quote": "We have just announced\nacquisition of ListEngage, a leader in marketing tech and Salesforce.",
+          "reason": "Describes the ListEngage acquisition as enhancing marketing tech and\nSalesforce capabilities."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_098",
+          "grade": 2,
+          "quote": "And capital payout policy, currently; the stated policy continues to\nbe to return 80% to 100%",
+          "reason": "Confirms TCS is actively looking for more\nacquisitions while keeping the 80% to 100% payout policy."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_099",
+          "grade": 2,
+          "quote": "if we end up making a huge acquisition\nthat impact our ability to do a cash flow, we will be upfront about it.",
+          "reason": "Adds the caveat that TCS would communicate upfront if a huge\nacquisition affected cash flow payouts."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_007",
+          "grade": 2,
+          "quote": "Our capital allocation policy remains unchanged, i.e. to\ngive substantial free cash flow back to shareholders.",
+          "reason": "Reiterates in\nQ3 FY26 that the capital allocation policy remains unchanged."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_012",
+          "grade": 2,
+          "quote": "On M&A, we announced the acquisition of\nCoastal Cloud , in the U.S. to strengthen our Salesforce and AI consulting\nservices.",
+          "reason": "Details the Coastal Cloud acquisition and combined top-5\nglobal Salesforce consultant positioning with ListEngage."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_097",
+          "grade": 1,
+          "quote": "should we assume that our acquisition\nintensity may also potentially go up in the coming years? And how does that\nchange our capital payout policy",
+          "reason": "Analyst question prompting\nKrithivasan's Q2 FY26 response on M&A intensity and payout policy."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q3_022",
+          "quote": "the increase both\nsequentially and Y-o-Y is primarily on account of legal expenses, also from\nleading from M&A-related ones",
+          "reason": "Mentions M&A-related legal fees in\nSG&A rather than the Salesforce acquisitions or payout policy."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_020",
+          "quote": "we also clarified that this would be a combination\nof equity and debt, and we'll also bring in finance partners for the equity.",
+          "reason": "Discusses financing for the Sovereign AI data center subsidiary\nrather than M&A or shareholder payout policy."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_005",
+          "quote": "Free cash flows were at $ 1.3 billion and invested\nfunds at the end of the period stood at $5.7 billion .",
+          "reason": "Reports Q1\nFY26 free cash flow and dividend without discussing M&A or the 80-100% payout\npolicy."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q11",
+      "query": "How did TCS's annualized AI\nservices revenue progress in Q1 FY26 and Q2 FY26 leading up to Q3 FY26, and what\nshare of Q3 FY26's annualized AI revenue came from BFSI versus Manufacturing?",
+      "query_type": "unanswerable",
+      "difficulty": "hard",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "This cannot be answered from the transcripts. In Q3 FY26,\nCOO Aarthi Subramanian explicitly noted that Q3 was the first time TCS published\nits annualized AI revenues ($1.5 billion annualized in mid-December at Analyst\nDay and $1.8 billion at Q3 close, growing 17.3% QoQ in constant currency),\nmeaning standalone Q1 FY26 and Q2 FY26 annualized AI revenue figures were not\ndisclosed. Additionally, while management described AI revenue conceptually as\ncovering AI for business transformation and AI for modernization across\nverticals, no vertical-wise revenue split (such as BFSI versus Manufacturing)\nwas provided.",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q3_059",
+          "quote": "in Q3, it's the first time we started publishing\nour annualized AI revenues. In mid-December, this number was US$1.5 billion\nannualized",
+          "reason": "Closest chunk confirming Q3 FY26 was the first\ndisclosure of annualized AI revenue, leaving Q1 and Q2 FY26 figures\nundisclosed."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q3_025",
+          "quote": "primarily 2 types of\nAI programs, AI for business transformation across industry value chains, across\nverticals. The second is when you use AI for modernization.",
+          "reason": "Categorizes the $1.8B AI revenue into two service buckets without breaking it\ndown by BFSI or Manufacturing."
+        },
+        {
+          "chunk_id": "tcs_FY25_Q4_044",
+          "quote": "we\nare not talking about huge material number at this time on these AI, we are\ndoing a lot of projects,",
+          "reason": "Comments in Q4 FY25 that AI projects were\nsmall/medium and not yet material, without disclosing an AI revenue number."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q12",
+      "query": "What were the exact quarterly rupee\nrevenues and standalone operating margin percentages generated by TCS's BSNL\nengagement in Q4 FY25, Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "unanswerable",
+      "difficulty": "medium",
+      "companies": [
+        "TCS"
+      ],
+      "reference_answer": "This cannot be answered from the transcripts. Across the\nfour calls from Q4 FY25 to Q3 FY26, TCS never disclosed the exact quarterly\nrupee revenue or standalone operating margin percentage of the BSNL\ncontract—providing only qualitative commentary (such as replacing BSNL revenue\nin Q4 FY25, a 70 bps benefit from lower third-party costs in Q1 FY26, and BSNL\nrevenue remaining flat or very similar sequentially in Q2 FY26 and Q3 FY26).",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "tcs_FY26_Q3_040",
+          "quote": "the revenue that we recognized this quarter is very similar to the\nrevenue that we got from BSNL last quarter",
+          "reason": "Describes Q3 FY26 BSNL\nrevenue qualitatively as similar to Q2 FY26 without disclosing rupee figures or\nmargins."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q2_088",
+          "quote": "crores BSNL this quarter\nhas remained flat",
+          "reason": "States BSNL remained flat in Q2 FY26 without\ngiving the exact rupee revenue or operating margin percentage."
+        },
+        {
+          "chunk_id": "tcs_FY26_Q1_048",
+          "quote": "so you would see a 70 basis points decline on\npositive impact because of lower third-party expenses",
+          "reason": "Gives the 70\nbps margin impact from lower third-party expenses in Q1 FY26 rather than\nstandalone BSNL revenue or margin."
+        }
+      ]
+    }
+  ]
+}

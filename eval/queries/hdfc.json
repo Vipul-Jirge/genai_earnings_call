@@ -1,0 +1,891 @@
+{
+  "run_mode": "cross_document",
+  "queries": [
+    {
+      "query_id": "cross_q01",
+      "query": "How did HDFC Bank's credit-to-deposit ratio progress from Q4 FY25 through Q3\nFY26, and how did management's framing of its target range and timeline evolve\nover that period?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25, HDFC Bank had reduced\nits credit-to-deposit (CD) ratio from ~110% at the merger to ~96% as of\nMarch 2025, guiding for a less steep downward path toward its pre-merger range\nof 85%-90% (87%-and-change pre-merger, below 90%) in FY27. In Q1 FY26, the CD\nratio edged down to ~95%, though MD & CEO Sashidhar Jagdishan noted the bank was\nfocused on a downward trajectory rather than being tied to a specific number. In\nQ2 FY26, despite incremental LDR rising on strong credit demand, management\nreiterated that progression is non-linear and the directional move from 96% to\nbelow 90% remained intact. By Q3 FY26, management emphasized that the CD ratio\nis not a regulatory benchmark and would not constrain growth, expecting FY26 to\nend in the 90%-96% range (around ~95%) and FY27 to land in the broad 85%-90%\nrange (practically around ~90%, or low 90s over 1-2 years).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_004",
+          "grade": 2,
+          "quote": "brought down from the\nhighs at the time of merger, which was at about 110% to around 96% as of\nMarch 2025.",
+          "reason": "States Q4 FY25 CD ratio reached ~96% from ~110% at\nmerger and would continue on a less steep downward path."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_033",
+          "grade": 2,
+          "quote": "So we do expect that FY '27 is when it\nwill come below that 90 mark.",
+          "reason": "Provides Q4 FY25 target range\nof 85%-90% (pre-merger ~87%) and FY27 timeline to drop below 90%."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_004",
+          "grade": 2,
+          "quote": "bring down the CD / credit\ndeposit ratio from 110% at the time of merger to about 95% as we speak today.",
+          "reason": "Reports Q1 FY26 CD ratio improved to ~95%."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_057",
+          "grade": 2,
+          "quote": "We are at 95, 96. Last quarter was 96.\nWe are at 95 thereabout in CD ratio.",
+          "reason": "Compares Q1 FY26 (~95%) to Q4\nFY25 (~96%) and reiterates the 85%-90% medium-term target."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_059",
+          "grade": 2,
+          "quote": "not necessarily be tied down to a\nparticular CD ratio number, we are going to be happy to do so.",
+          "reason": "Shows Q1 FY26 flexibility around a downward direction without tying to an exact\nCD ratio figure."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_013",
+          "grade": 2,
+          "quote": "It\nis not a linear progression, and what is more important is that direction of the\ntravel",
+          "reason": "Explains in Q2 FY26 that quarterly LDR moves are non-linear\nwhile maintaining the 96% to below-90% direction."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_004",
+          "grade": 2,
+          "quote": "we believe that our glide path to\nlowering of CD ratio will continue.",
+          "reason": "States in Q3 FY26 that CD ratio\nis not a regulatory indicator and will not constrain growth despite staying on a\ndownward glide path."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_007",
+          "grade": 2,
+          "quote": "over the next 1 year to 2 years, we would be getting down further into the\nlevels",
+          "reason": "CFO guides in Q3 FY26 for reaching 90s or low 90s over the\nnext 1 to 2 years."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_016",
+          "grade": 2,
+          "quote": "try and be in a range of somewhere between 90% to 96% in the year FY '26",
+          "reason": "Sets Q3 FY26 expectations of 90%-96% for FY26 and 85%-90% by FY27\nwhile noting no regulatory mandate exists."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_024",
+          "grade": 2,
+          "quote": "if 90% is that range, then somewhere around the 90% is\nsomething that we'll be happy with.",
+          "reason": "Clarifies in Q3 FY26 that ~95%\nfor FY26 and around ~90% for FY27 are practical targets within the broad range."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_012",
+          "grade": 1,
+          "quote": "while the deposit\ngrowth was good, the incremental LDR did rise. How do we think about LDRs from\nhere on?",
+          "reason": "Analyst question noting the Q2 FY26 uptick in incremental\nLDR that prompts management's Q2 response."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q3_043",
+          "quote": "LCR, we reported 116 in this\nquarter.",
+          "reason": "Reports Liquidity Coverage Ratio (LCR) rather than the\ncredit-to-deposit ratio."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_061",
+          "quote": "the\nborrowing mix to the total liabilities now stands at about 14%. Premerger, it\nwas in single digit",
+          "reason": "Discusses the pre-merger and post-merger glide\npath for the borrowing mix, not the CD ratio."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_017",
+          "quote": "our capital generated is 60 basis points and the\nconsumption is 60 basis points",
+          "reason": "Refers to capital ratio generation\nand consumption rather than loan-to-deposit ratio."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q02",
+      "query": "How did HDFC Bank's cost of funds and management's\nexplanation of the deposit repricing lag progress between Q4 FY25 and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25, HDFC Bank's cost of funds was stable at ~4.9%,\nwith management noting that deposit-side rate cuts take time to factor in\ncompared to policy-linked loans. In Q1 FY26, management explained that deposit\ncosts did not yet reflect the policy rate cuts because liabilities are mostly\nfixed with a modified duration of ~1 to 1.3 years and a significant portion of\ndeposits centered at 12-18 months (mid 15-18 months), taking several quarters to\nreprice. In Q2 FY26, cost of funds fell 18-20 bps sequentially (and 30 bps\noverall from 4.9% to 4.6%): savings account rate cuts were fully factored in,\nwhile the 70-80 bps time deposit rate cuts take nearly six quarters to flow\nthrough, leaving 4-5 quarters of tailwinds ahead due to slightly longer retail\ndeposit duration. By Q3 FY26, cost of funds declined another 10-11 bps\nsequentially, with HDFC Bank having cut TD rates about two-thirds of the 125 bps\npolicy reduction and roughly five quarters still remaining for full\nflow-through.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_008",
+          "grade": 2,
+          "quote": "The cost of funds is also very stable at about 4.9.",
+          "reason": "Establishes Q4 FY25 cost of funds at ~4.9% and notes funding rates\ntake time to reflect policy cuts."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_043",
+          "grade": 2,
+          "quote": "for the entire cost of funds to play out, it takes a few\nquarters.",
+          "reason": "Details in Q1 FY26 that deposits are largely centered\nat 12-18 months (mid 15-18 months), delaying cost of funds transmission."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_084",
+          "grade": 2,
+          "quote": "the deposit costs do not\nreflect yet fully pricing in of the policy rate change.",
+          "reason": "Confirms in\nQ1 FY26 that managed deposit costs had not yet reflected policy rate\nreductions."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_085",
+          "grade": 2,
+          "quote": "the\nmodified duration will be about a year or 1.3 years.",
+          "reason": "Gives the ~1\nto 1.3-year modified duration of fixed liabilities explaining the Q1 FY26\nrepricing lag."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_004",
+          "grade": 2,
+          "quote": "over\nthe next 6 to 12 months the deposit repricing having some amount of tailwind\neffect in the NIMs.",
+          "reason": "Highlights in Q2 FY26 opening remarks that\ndeposit repricing will provide NIM tailwinds over 6 to 12 months."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_011",
+          "grade": 2,
+          "quote": "From a cost of funds point\nof view, the 4.9% came to 4.6%, so 30 basis points.",
+          "reason": "Quantifies Q2\nFY26 cost of funds drop to 4.6% (18-20 bps in quarter) and six-quarter TD\nrepricing timeline with 4-5 quarters left."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_020",
+          "grade": 2,
+          "quote": "Our cost of funds moved down by about 18 - 19 basis points\nor so in this quarter.",
+          "reason": "Confirms in Q2 FY26 that savings rate cuts\nare fully factored in while TD cuts take almost six quarters."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_022",
+          "grade": 2,
+          "quote": "we tend to have a slightly longer\nduration especially on the retail side.",
+          "reason": "Explains in Q2 FY26 that\nlonger retail deposit duration lengthens the repricing tailwind relative to\npeers."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_019",
+          "grade": 2,
+          "quote": "our cost of\nfunds is down by about 10 basis points, 11 basis points or so in the quarter.",
+          "reason": "Reports the 10-11 bps sequential decline in cost of funds during Q3\nFY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_047",
+          "grade": 2,
+          "quote": "that takes\nalmost 5 quarters to flow in. Part of that this quarter, you have seen 10, 11\nbasis points",
+          "reason": "Notes in Q3 FY26 that TD rates were cut about\ntwo-thirds of the 125 bps policy cut with nearly 5 quarters left to flow\nthrough."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q1_008",
+          "quote": "the change in the yield on assets is about 20 basis points or so.",
+          "reason": "Describes asset-side EBLR yield repricing rather than cost of funds or deposit\nrepricing."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_040",
+          "quote": "you'll see the\nfull 50 basis points impact happening in this quarter",
+          "reason": "Discusses\nrepo rate transmission on loans/assets in Q1 rather than liability cost of\nfunds."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_044",
+          "quote": "The merger benefits come\na lot on the P&L through the cost of funds because you replace the borrowings",
+          "reason": "Discusses structural post-merger ROA levers (borrowing replacement\nand CASA mix) rather than quarterly cost of funds progression."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q03",
+      "query": "How much did HDFC Bank add to contingent and\ngeneral provisions in Q1 FY26 and Q2 FY26, and what different drivers or\noffsetting events did management cite in each quarter?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q1 FY26, HDFC Bank added INR 1,700 crores in contingent\nprovisions (over and above its HDB Financial Services IPO stake-sale windfall),\nlifting contingent provisions from 51 bps to ~57 bps of the loan portfolio;\nmanagement stated this had no correlation to any asset-quality pain points and\nwas model-based resiliency across asset pools. In Q2 FY26, following a one-off\nNPA upgrade/recovery from the erstwhile HDFC Limited book that released\nprovisions, management added ~INR 1,600 crores to contingent provisions (up 1-2\nbps) on a precautionary basis to neutralize the recovery effect, alongside\n~INR 600 crores in general provisions (rising from ~40 bps to 41 bps of loans)\nto support loan growth.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY26_Q1_061",
+          "grade": 2,
+          "quote": "We were at 51 basis points prior to this. Now the\ncontingent provision is about 57 basis points of the loans portfolio.",
+          "reason": "Explains Q1 FY26 contingent provision rose from 51 to 57 bps via\nstress probability models to build resiliency."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_063",
+          "grade": 2,
+          "quote": "the contingent provisions has no\ncorrelation to any pain points that we are likely to have.",
+          "reason": "CEO\nconfirms in Q1 FY26 that the contingent buffer reflects future resilience rather\nthan credit stress."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_007",
+          "grade": 2,
+          "quote": "at an aggregate level, the contingent provisions have been added by about\nRs.1,600 crores or so.",
+          "reason": "Links Q2 FY26 ~Rs.1,600 crore contingent\nprovision addition to provisions released from a one-off NPA upgrade."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_031",
+          "grade": 2,
+          "quote": "Contingent provision as\nthe name suggests, it is precautionary and not anticipatory and where there is\navailable an opportune space, we do.",
+          "reason": "Confirms Q2 FY26 contingent\naddition was precautionary, utilizing the opportune space from the recovery\nrelease."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_050",
+          "grade": 2,
+          "quote": "We also\nhave added general provisions of about Rs.600 crores. That general provision is\nbecause we have a loan growth",
+          "reason": "Quantifies both the ~Rs.1,600 crore\ncontingent addition and the ~Rs.600 crore general provision addition (40 to 41\nbps) in Q2 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_060",
+          "grade": 1,
+          "quote": "this contingent provision of INR1,700 crores. This was a little over and above\nwhatever you use the windfall gain for.",
+          "reason": "Analyst question supplying\nthe INR 1,700 crores figure and HDB windfall gain context for Q1 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_030",
+          "grade": 1,
+          "quote": "on the recoveries, there\nwas some provisioning release, and that was the reason for contingency",
+          "reason": "Analyst question framing the link between Q2 FY26 recovery releases\nand contingency provisioning."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_025",
+          "quote": "there was some net addition of INR60 crores for\nvarious other reasons.",
+          "reason": "Refers to Q4 FY25 AIF/other provision net\nmovement rather than Q1/Q2 FY26 contingent and general provisions."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_007",
+          "quote": "whatever required according to the\nregulatory requirement, there was about 5 billion or so thereabouts, which have\nbeen taken.",
+          "reason": "Covers Q3 FY26 agri regulatory inspection provisions\nrather than Q1/Q2 contingent or general provisions."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_011",
+          "quote": "on the credit cost, while it's still very, very\nbenign, it has moved up from 29 to 41 basis points",
+          "reason": "Refers to net\ncredit cost movement in Q1 FY26 rather than contingent/general provision stock\nadditions."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q04",
+      "query": "What did HDFC Bank's\nmanagement report regarding Priority Sector Lending (PSL) compliance,\nsub-segment shortfalls, and regulatory inspection impacts on its agricultural\nbook across Q4 FY25, Q1 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25\nand Q1 FY26, management stated that HDFC Bank comfortably met the aggregate 40%\nPSL requirement—even exceeding it in FY25 (with PSLC sales exceeding buys)\ndespite absorbing one-third of the erstwhile HDFC Limited book—but had a ~1%\nshortfall in two sub-segments: Small and Marginal Farmers (SMF) and weaker/micro\nsections, which it actively seeks to close via PSLCs, IBPCs, PTCs, on-lending,\nor RIDF as a last resort with similar ROA impact. In Q3 FY26, following\ncompletion of the RBI regulatory inspection of its agricultural portfolio, the\nbank took a one-time ~5 billion provision subsumed in the December quarter and\ninitiated a recalibration of its agri book around 'scale of finance' to\ndistinguish true farm requirements from amounts above them.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_011",
+          "grade": 2,
+          "quote": "There are two\nsub-segments, which is the small and marginal farmer segment and a weaker\nsection",
+          "reason": "States in Q4 FY25 that aggregate 40% PSL is met while ~1%\nshortfalls in SMF and weaker sections are managed via market instruments or\nRIDF."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_063",
+          "grade": 2,
+          "quote": "About that\npercent-or-so is where it is. We endeavor to close it",
+          "reason": "Reconfirms in\nQ4 FY25 that the SMF and weaker section PSL shortfall remained ~1%."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_075",
+          "grade": 2,
+          "quote": "there were sales also\nwhich exceeded the buy in the year, because we were excess at the aggregate\nlevel.",
+          "reason": "Explains active PSLC management in Q1 FY26 given aggregate\nexcess above the 40% target in FY25."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_076",
+          "grade": 2,
+          "quote": "we are reasonably Comfortable at an overall private sector\nportfolio despite adding one-third",
+          "reason": "Confirms comfort on overall PSL\nportfolio in Q1 FY26 despite adding HDFC Limited's balance sheet."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_077",
+          "grade": 2,
+          "quote": "even the last year that\nyou referred to, we were about the percentage point or so looking for cover.",
+          "reason": "Notes ongoing ~1% shortfall in SMF and micro segments in Q1 FY26 due\nto limited market availability."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_007",
+          "grade": 2,
+          "quote": "Our regulatory inspection is also complete. And whatever\nrequired according to the regulatory requirement, there was about 5 billion or\nso thereabouts",
+          "reason": "Discloses the ~5 billion agri regulatory inspection\nprovision and upcoming scale-of-finance recalibration in Q3 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_009",
+          "grade": 2,
+          "quote": "Yes, it is already\nsubsumed in December.",
+          "reason": "Confirms the 5 billion agri regulatory\nprovision was fully absorbed in the Q3 FY26 (December) quarter."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_013",
+          "grade": 2,
+          "quote": "it depends on loan item\nand what is the scale of finance on each one",
+          "reason": "Explains in Q3 FY26\nwhy an aggregate affected portfolio size cannot be isolated from loan-level\nscale-of-finance checks."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_006",
+          "grade": 1,
+          "quote": "two large banks have been asked by RBI to make provisions on a certain\nagri portfolio because of non-compliance issues",
+          "reason": "Analyst question\nprompting HDFC Bank's Q3 FY26 disclosure on agri regulatory inspection\ncompliance."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_015",
+          "quote": "agriculture, that's now part of the retail management team who handled the\ntwo-wheeler and auto business",
+          "reason": "Discusses internal management\nrestructuring of agriculture rather than PSL compliance or regulatory\ninspection."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_021",
+          "quote": "Credit costs,\nnormally, in the June and December quarters are slightly elevated, because of\nthe agri",
+          "reason": "Discusses seasonal crop-cycle credit cost fluctuations in\nagri rather than PSL or regulatory provisions."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_027",
+          "quote": "There will be seasonality in agri segment. Outside\nof that, every segment, including the agri segment",
+          "reason": "Covers agri\nasset quality and slippages rather than regulatory inspection compliance."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q05",
+      "query": "How did HDFC Bank's commentary on credit\ncard revolver trends, card spending behavior, and the role of credit cards in\ngenerating deposit balances develop across Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q1 FY26, HDFC Bank noted it had 24 million credit cards\nwith 15%-20% penetration in its customer base—its highest product penetration.\nIn Q2 FY26, management explained that net card receivables grew tepidly despite\nstrong issuances and industry spend because revolve rates declined (customers\nwere mostly transactors), the bank remained cautious on raising credit lines for\nrevolvers, and it skipped low-economics festive e-commerce spend offers. By Q3\nFY26, management detailed that overall card spend rose 15% YoY (discretionary\nup 21% YoY) while revolver balances remained under two-thirds of pre-2020\nlevels; crucially, HDFC Bank emphasized its strategic shift toward using cards\nas a deposit enabler rather than a revolver-led receivable book, noting\ncardholders keep >5.5x deposit balances (up from <4x pre-2020) and account\nfor 20%-25% of total deposit momentum/healthy balances.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY26_Q1_027",
+          "grade": 2,
+          "quote": "We have 24 million cards.\nIt is one of the highest penetration with that.",
+          "reason": "Gives Q1 FY26 card\nbase of 24 million and 15%-20% customer penetration."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_063",
+          "grade": 2,
+          "quote": "we have seen that the revolve rate has\nnot picked up, if anything, it has only come down.",
+          "reason": "Notes in Q2 FY26\nthat revolve rates fell, credit line increases for revolvers were restricted,\nand transactors dominated."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_064",
+          "grade": 2,
+          "quote": "we did not participate in some of the large spends that happens during\njust about the start of the festival on e-commerce platforms.",
+          "reason": "Explains in Q2 FY26 that opting out of uneconomic e-commerce festive offers\ncaused tepid net receivable growth."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_029",
+          "grade": 2,
+          "quote": "we do see revolver rates not picking up. So which means\npeople are spending to pay down.",
+          "reason": "Reports Q3 FY26 card spend up 15%\nYoY (discretionary +21% YoY) alongside stagnant revolver rates."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_038",
+          "grade": 2,
+          "quote": "we see almost north\nof 5.5x deposit balances from the customers.",
+          "reason": "Quantifies in Q3 FY26\nthat cardholders hold >5.5x deposit balances relative to 100 outstanding."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_070",
+          "grade": 2,
+          "quote": "we are looking at it as an\nenabler for our liabilities or deposits.",
+          "reason": "Articulates the Q3 FY26\ntransactor-led card strategy, estimating card spends/customers drive 20%-25% of\ndeposit momentum."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_072",
+          "grade": 2,
+          "quote": "compare to today's revolvers, they are slightly under 2/3 level",
+          "reason": "Shows Q3 FY26 revolvers at under 2/3rds of pre-2020 levels while cardholder\ndeposit balances rose from <4x to >5.5x."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_062",
+          "grade": 1,
+          "quote": "The cards book has not grown as much in this quarter.\nHowever, the card issuances and the spends have been growing",
+          "reason": "Analyst question highlighting the Q2 FY26 divergence between card\nissuances/spends and card receivables."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_069",
+          "grade": 1,
+          "quote": "the spend market share for you is doing well, CIF market\nshare is doing well. So why is it not reflecting in the receivables?",
+          "reason": "Analyst question prompting management's Q3 FY26 explanation of its transactor\nand deposit-enabler card model."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q2_066",
+          "quote": "Normally, it has been between 65% to 75% or so is\nexisting, and that has been the level",
+          "reason": "Covers existing-to-bank share\nof new card acquisitions rather than revolver trends or deposit linkages."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_041",
+          "quote": "when a new mortgage is given, the\ncredit card penetration, we have been successful, as Kaizad alluded to, is now a\nlittle more than 14%",
+          "reason": "Describes credit card cross-sell onto new\nmortgage customers rather than cardholder behavior or deposit generation."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_077",
+          "quote": "our auto loans are almost a little\nmore than 80% self-funded, which means the customers when they take auto loan",
+          "reason": "Discusses self-funding via liability balances in the auto loan book\nrather than credit cards."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q06",
+      "query": "What did\nHDFC Bank's management disclose across Q4 FY25, Q1 FY26, and Q3 FY26 regarding\nits multi-year branch expansion, branch-level deposit productivity, and\nnear-term branch addition plans?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25, HDFC Bank\nnoted its branch market share stood at 6% (supporting 11% deposit share) and\noutlined its multi-year expansion trajectory (250, 350, 750, ~1,400, 900, and\n~700 branches), shifting focus toward productivity. In Q1 FY26, management\nexplained that its ~4,000 quarterly employee addition was largely driven by\nstaffing branches opened in Q4 FY25 with asset and branch sales forces. In Q3\nFY26, management provided exact branch counts (250 in 2020, 350 in '21, 750 in\n'22, 1,500 in '23, 900 in '24, 700 in '25, totaling 9,600+ branches), noting\nper-branch productivity rose from INR 237 crores ('19-'23) to INR 305 crores.\nYoung branches (<5 years, 43% or ~4,800 branches) break even in ~2 years (22\nmonths metro/urban, 27 months semi-urban/rural) and already contribute >20% of\nincremental deposits, with 5-10 year branches scaling 3x. For the near term, CFO\nstated the bank will not add 5%-7% (500-700) branches annually, preferring to\nstabilize this ~4,800-branch cohort and add selectively in suburbs.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_017",
+          "grade": 2,
+          "quote": "Our\nmarket share on distribution, which is branches is 6%",
+          "reason": "Establishes\nHDFC Bank's 6% market share of branches in Q4 FY25."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_046",
+          "grade": 2,
+          "quote": "250 branches to 350 branches to 750\nto 1,400-something to 900 to 700 something now.",
+          "reason": "Outlines the\nmulti-year branch addition cadence and pivot toward productivity in Q4 FY25."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_035",
+          "grade": 2,
+          "quote": "these are the impact of\nthe branches that we opened in the fourth quarter of last year.",
+          "reason": "Links Q1 FY26 hiring spike to branches opened in Q4 FY25."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_036",
+          "grade": 2,
+          "quote": "both asset sales force as well as the\nbranch sales force have added. And getting those branches fully manned.",
+          "reason": "Confirms Q1 FY26 sales force additions were to fully man newly opened\nbranches."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_036",
+          "grade": 2,
+          "quote": "we are now\nat about INR305 crores or thereabouts on a per branch at an aggregate level.",
+          "reason": "Provides exact 2020-2025 branch additions, 9,600+ total, INR 305 cr\nproductivity, 22/27-month breakeven, and >20% incremental deposit contribution."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_060",
+          "grade": 2,
+          "quote": "5% to 7% implies 500\nto 700 branches annual. I don't believe that, that kind of branch addition in\nthe near future.",
+          "reason": "CFO states in Q3 FY26 that near-term annual branch\nadditions will not be at the 500-700 (5%-7%) pace."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_061",
+          "grade": 2,
+          "quote": "stabilize the last cohort of the 4,800\nbranches stabilize and start to get to a certain level of maturity",
+          "reason": "CEO explains in Q3 FY26 the focus on maturing the 4,800-branch cohort while\nadding selectively in suburbs."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_063",
+          "grade": 2,
+          "quote": "recalibration and doing it in phases is something that we have been\ndoing, it's not a new thing.",
+          "reason": "Frames Q3 FY26 phased recalibration of\nbranch expansion within HDFC Bank's 30-year history."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_035",
+          "grade": 1,
+          "quote": "every year, we are going down in terms\nof branch expansion.",
+          "reason": "Analyst question in Q3 FY26 on declining\nannual branch additions and vintage deposit buildup."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_059",
+          "grade": 1,
+          "quote": "are you still looking to grow or add\nabout 5%, 7% branches this year and in FY'27",
+          "reason": "Analyst question\nasking for near-term FY26/FY27 branch addition plans."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_015",
+          "quote": "we expanded our geographical reach\nto 2.25 lakh -- 225,000 villages.",
+          "reason": "Refers to rural village reach\nrather than bank branch count or branch deposit productivity."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_040",
+          "quote": "we did see approximately 1,000 people migration\nfrom back office to front office",
+          "reason": "Covers internal staff migration\nrather than branch openings or branch-level productivity."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_039",
+          "quote": "we continue to invest into the future, into\ntechnology, into distribution and into resources",
+          "reason": "General\npost-merger remark on distribution investment without branch metrics or addition\nplans."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q07",
+      "query": "How did HDFC Bank's stance\nand observations on pricing competition in home loans and auto or fixed-rate\nproducts evolve from Q4 FY25 through Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25,\ndespite intense competition in mortgages and autos, HDFC Bank had not cut\nlending rates on fixed-rate products (like vehicle or personal loans) following\nthe 50 bps repo cut, adhering to its risk-based pricing bands. In Q1 FY26,\nmortgage disbursals were consciously slowed because public sector banks priced\nat 7.1%-7.3%, whereas HDFC Bank sought 50-80 bps higher rates alongside holistic\ncustomer relationships, while noting fixed-rate competition could emerge during\nthe Q2 festive season. In Q2 FY26, following the June 50 bps repo cut,\nmanagement refused to match peers who lowered mortgage rates—later observing\nsome peers raising rates back up—though Deputy MD Kaizad Bharucha noted full\npricing sanity was still some distance away. By Q3 FY26, management reiterated\nit competes via relationships rather than price (noting auto loans are >80%\nself-funded via liability balances) and observed 'irrational pricing' from\nPSU/system players spreading across both home loans and auto loans, which\nmanagement expected would prove unsustainable within a couple of quarters.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_080",
+          "grade": 2,
+          "quote": "from a price competitiveness point of view, let it be mortgage product or auto\nproduct and so on.",
+          "reason": "Notes intense competition in mortgage and auto\nproducts in Q4 FY25 while maintaining consistent risk-based pricing bands."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_082",
+          "grade": 2,
+          "quote": "No, we've not cut, but we\ndo have a risk-based pricing model for us",
+          "reason": "Confirms in Q4 FY25 that\nHDFC Bank had not cut fixed-rate auto/lending rates."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_009",
+          "grade": 2,
+          "quote": "As regards mortgages, that too has\nseen intense competition from the public sector enterprises.",
+          "reason": "Highlights intense PSU competition in mortgages in Q1 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_047",
+          "grade": 2,
+          "quote": "institutions, particularly on the\npublic sector side, which have a rate of anywhere 7.1, 7.3 or thereabouts, we\nare not competing",
+          "reason": "Quantifies PSU mortgage rates at 7.1%-7.3% in Q1\nFY26 and explains HDFC Bank consciously slowed disbursals to price 50-80 bps\nhigher."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_091",
+          "grade": 2,
+          "quote": "you will\nfind some of this competition playing out as the festive season picks up in the\nnext quarter.",
+          "reason": "Notes in Q1 FY26 that fixed-rate product competition\nwas muted in a slower Q1 and expected to play out in Q2."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_055",
+          "grade": 2,
+          "quote": "We chose not to go down the interest\nrate ladder and participate at those levels",
+          "reason": "States in Q2 FY26 that\nHDFC Bank declined to match post-June rate cuts by mortgage peers, some of whom\nlater raised rates back."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_057",
+          "grade": 2,
+          "quote": "It is coming back to some levels of sanity, but I would think it is\nyet a little distance away",
+          "reason": "Assesses in Q2 FY26 that home loan\npricing sanity was partially returning in an uneven market."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_077",
+          "grade": 2,
+          "quote": "we are addressing competition only\nthrough relationship and not through pricing.",
+          "reason": "Explains in Q3 FY26\nthat competition in mortgages and >80% self-funded auto loans is addressed via\nrelationships, not price."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_078",
+          "grade": 2,
+          "quote": "we don't feel any need to do business at price points which don't make\neconomic sense.",
+          "reason": "DMD notes in Q3 FY26 that HDFC Bank remains the\nlargest auto financier without chasing uneconomic price points."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_082",
+          "grade": 2,
+          "quote": "these are two products\nwhere we have certainly seen some amount of, if I may say, a bit of irrational\npricing",
+          "reason": "Identifies irrational pricing in both auto and home loans\nin Q3 FY26 and predicts it will burn out within a couple of quarters."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_079",
+          "grade": 1,
+          "quote": "have we started cutting\nlending rates on fixed rate products like vehicle loans or personal loans",
+          "reason": "Analyst question in Q4 FY25 initiating discussion of fixed-rate\nvehicle and personal loan pricing."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_081",
+          "grade": 1,
+          "quote": "Are you seeing that aggression in the auto segment from\nthe public sector or maybe the broader system",
+          "reason": "Analyst question in\nQ3 FY26 asking about escalating PSU/system pricing aggression in auto loans."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_008",
+          "quote": "the corporate\nloans of the larger ticket corporate loans and the larger ticket SME loans, have\nbeen very competitive",
+          "reason": "Discusses PSU pricing competition in large\ncorporate and SME loans rather than home or auto loans."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_059",
+          "quote": "this is incremental to the bank's yield as well as\nthe retail product yield.",
+          "reason": "Discusses gold loan yields rather than\nmortgage or auto loan pricing competition."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_019",
+          "quote": "capital market segments where it has been low, where we have not paid\nrates as much as what the market has demanded",
+          "reason": "Refers to pricing\ndiscipline on deposits rather than lending rates on home or auto loans."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q08",
+      "query": "What did HDFC Bank report regarding retail\nversus non-retail deposit dynamics, deposit growth rates, and the retail share\nof total deposits across Q4 FY25, Q2 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25, HDFC Bank reported full-year deposit growth of\n~15.8% (INR 3.4 trillion), driven by selecting retail deposits while staying\ncircumspect on high-priced non-retail deposits with lower lendable value (though\ncustomer preference drove INR 2 trillion in full-year time deposits). In Q2\nFY26, retail deposits reached ~83% of total deposits—rising by 1 percentage\npoint as non-retail deposits declined due to disciplined pricing while retail\ndeposits grew—with average deposits up ~15% YoY. In Q3 FY26, retail remained\n~83% of deposits (branch-driven deposits from individuals and their affiliated\norganizations, though the exact granular-vs-quasi-institutional split is\nunpublished); individual retail deposits grew in solid double digits, whereas\nnon-individual branch deposits (institutions, trusts, HUFs) grew in higher\nsingle digits and institutional/non-retail deposits (such as capital market\nsegments) grew in mid-single digits due to rate discipline.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_008",
+          "grade": 2,
+          "quote": "we kept it stable by\nselecting retail deposits and not pricing up on the nonretail deposits",
+          "reason": "Explains Q4 FY25 strategy of prioritizing retail deposits over costly\nnon-retail deposits."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_011",
+          "grade": 2,
+          "quote": "if you see the past year, rate of deposit growth about 15.8%-orso, that's\nINR3.4 trillion in the year.",
+          "reason": "Reports Q4 FY25 full-year deposit\ngrowth of ~15.8% (INR 3.4 trillion)."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_028",
+          "grade": 2,
+          "quote": "the deposits that come from our retail network is\nabout 83% or thereabouts.",
+          "reason": "Reports Q2 FY26 retail deposit share at\n~83% (up 1 percentage point as non-retail declined)."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_029",
+          "grade": 2,
+          "quote": "averages, I think we have grown really\ndecently well at about 15% year-on-year.",
+          "reason": "Reports ~15% YoY average\ndeposit growth and disciplined pricing in Q2 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_019",
+          "grade": 2,
+          "quote": "retail there are individuals in\nretail, which have been phenomenally growing and growing.",
+          "reason": "Contrasts\nstrong individual retail growth against slower non-individual branch (trusts,\nHUFs) and capital-market deposits in Q3 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_020",
+          "grade": 2,
+          "quote": "In the non-retail, tactically we did\nnot sort of offer the kind of market rates that were there.",
+          "reason": "CEO\nconfirms steady granular retail growth vs tactical rate restraint in non-retail\ndeposits in Q3 FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_052",
+          "grade": 2,
+          "quote": "the individual individual within the branches were in the solid double-digit\ngrowth.",
+          "reason": "Quantifies Q3 FY26 growth brackets: institutional\nmid-single digits, non-individual branch higher single digits, individual solid\ndouble-digit."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_056",
+          "grade": 2,
+          "quote": "I\ndon't think we have published that. But yes, when we say that is a branch-driven\ndeposits",
+          "reason": "Clarifies in Q3 FY26 that granular vs quasi-institutional\nsplit within the 83% retail bucket is not published."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_055",
+          "grade": 1,
+          "quote": "within your total deposits, 83% is\nclassified as retail. How much would be the granular retail",
+          "reason": "Analyst\nquestion referencing the 83% retail share in Q3 FY26 and asking for its\nsub-breakdown."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q1_004",
+          "quote": "Last year, we have grown our average deposits at a healthy pace of 16%\nyear-on-year",
+          "reason": "From Q1 FY26 recapping FY25 average deposit growth\nrather than Q4 FY25, Q2 FY26, or Q3 FY26 retail/non-retail trends."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_031",
+          "quote": "our CASA emanates out of the kind of\nengagement that we do to the retail segment.",
+          "reason": "Discusses Q1 FY26 CASA\nbehavior among middle/upper-middle retail customers rather than retail vs\nnon-retail deposit shares."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_051",
+          "quote": "time\ndeposit could be 11.5 and CASA could be 10.5 and so somewhere in that level.",
+          "reason": "Gives deposit market share split by time deposits vs CASA rather than\nretail vs non-retail mix or growth."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q09",
+      "query": "How did HDFC Bank's asset-side management reorganization announced in Q4 FY25\ntranslate into loan classification and reporting changes in Q1 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25, following Commercial and Rural Banking (CRB)\nhead Rahul Shukla taking a personal sabbatical, HDFC Bank placed the entire\nasset side of its balance sheet and investment banking under Deputy MD Kaizad\nBharucha to remove grassroots overlap and unlock cross-sell synergies—such as\nmoving agriculture under the retail auto/two-wheeler leadership alongside gold\nloans across 225,000 villages. In Q1 FY26, this reorganization manifested in a\nregrouping of CRB loan classifications: small and mid-market was broken out\nseparately, emerging corporates shifted into the corporate segment, and core\nretail portions of the agriculture and Sustainable Livelihood Initiative (SLI)\nbooks moved into the retail segment. Management clarified that product-level\nheads (such as the SLI head) and ground-level staff remained unchanged, only\nreporting into a new hierarchy (e.g., into retail franchise head Arvind).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_015",
+          "grade": 2,
+          "quote": "agriculture, that's now part of the retail management team who handled the\ntwo-wheeler and auto business",
+          "reason": "Describes Rahul Shukla's sabbatical\nand the Q4 FY25 reorganization moving agriculture under retail alongside auto/2W\nand gold loans."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_016",
+          "grade": 2,
+          "quote": "Kaizad now handles the entire asset side of the balance sheet and the\ninvestment banking business.",
+          "reason": "Explains in Q4 FY25 that the entire\nasset side was consolidated under Deputy MD Kaizad Bharucha."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_012",
+          "grade": 2,
+          "quote": "some agriculture book and some SLI\nbook, which are part of retail, which are core retail, which has moved",
+          "reason": "Details the Q1 FY26 CRB loan regrouping: small/mid-market separated,\nemerging corporates to corporate, and agri/SLI books to retail."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_014",
+          "grade": 2,
+          "quote": "the respective business\nheads have remained the same. They've been reporting into a different hierarchy\nwho report into Sashi differently.",
+          "reason": "Clarifies in Q1 FY26 that\nproduct heads and ground staff stayed the same, only reporting lines changed\n(e.g., SLI into Arvind's retail franchise)."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_011",
+          "grade": 1,
+          "quote": "notice that the CRB loan\nclassification has been regrouped. So how are the portfolios now allocated",
+          "reason": "Analyst question in Q1 FY26 asking how the CRB loan regrouping maps\nto business heads."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q1_040",
+          "quote": "we did see approximately 1,000 people migration from back office to\nfront office",
+          "reason": "Refers to back-office-to-front-office staff\nredeployment rather than CRB/asset-side leadership or loan reporting\nregrouping."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_035",
+          "quote": "these are the impact\nof the branches that we opened in the fourth quarter of last year.",
+          "reason": "Explains Q1 FY26 headcount additions from new branch staffing rather than\nasset-side reorganization."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_073",
+          "quote": "As\nregards to the SME part of it, I think we have seen at a ground level a fair\namount of positivity",
+          "reason": "Covers Q2 FY26 SME loan demand commentary\nrather than organizational or classification restructuring."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q10",
+      "query": "How did HDFC Bank's borrowings as a share of\ntotal liabilities and management's approach to legacy HDFC Limited debt\nmaturities evolve across Q4 FY25, Q1 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "In Q4 FY25, HDFC Bank reported that its borrowing mix fell\nfrom 21% in December 2023 to 18% in March 2024 and ~14% by March 2025 (vs 8%-9%\npre-merger), with ~INR 0.5 trillion of legacy bonds maturing over the next 12\nmonths (and 60%-65% of HDFC Limited-book borrowings hedged), which could be\nmodestly replaced by cost-effective infrastructure borrowings. In Q1 FY26,\nmanagement clarified that a Form 20-F figure of 1.5 trillion reflected\nconsolidated subsidiaries rather than the standalone bank; while the bank\nprepaid/advanced some maturities in the prior year, fewer opportunities existed\nin FY26 given market rates, fair-value hits on early redemptions, and investors'\npreference to hold attractive coupons to maturity. By Q3 FY26, the borrowing mix\nstood static quarter-on-quarter at ~13%, with management reiterating a long-term\nconvergence opportunity toward ~7% (in line with the ~6%-7% industry level) as a\nkey cost-of-funds lever.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_008",
+          "grade": 2,
+          "quote": "December '23 was 21% and then from\nthen on last March, it was 18% and now it is 14% borrowing mix.",
+          "reason": "Traces the borrowing mix decline from 21% (Dec '23) to 18% (Mar '24) to 14%\n(Mar '25)."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_061",
+          "grade": 2,
+          "quote": "the\nborrowing mix to the total liabilities now stands at about 14%. Premerger, it\nwas in single digit",
+          "reason": "Notes ~0.5 trillion legacy bonds maturing over\nthe next year, 8%-9% pre-merger mix, and potential infra borrowing replacement."
+        },
+        {
+          "chunk_id": "hdfc_FY25_Q4_064",
+          "grade": 2,
+          "quote": "around 60%, 65% of\nthe borrowings, which will be hedged, which is again from the HDFC Limited\nbook",
+          "reason": "Specifies in Q4 FY25 that 60%-65% of legacy HDFC Limited\nborrowings are hedged."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_070",
+          "grade": 2,
+          "quote": "that 20F is a consolidation of all the subsidiaries.",
+          "reason": "Clarifies in Q1 FY26 that the 1.5 trillion 20-F maturity figure is consolidated\nrather than standalone bank debt."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_073",
+          "grade": 2,
+          "quote": "Last year, we did have some opportunity to prepay or try\nand advance some maturities, which we have taken through.",
+          "reason": "Notes in\nQ1 FY26 that debt prepayment opportunities from the prior year were much scarcer\nin FY26."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_074",
+          "grade": 2,
+          "quote": "you have to\ntake a fair value hit if at all there are any early redemptions of some of these\nlong-term debt",
+          "reason": "CEO explains in Q1 FY26 why early debt redemptions\nface fair-value hits and low investor uptake."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_047",
+          "grade": 2,
+          "quote": "the borrowing. Quarter-to-quarter has\nremained static at about 13%.",
+          "reason": "Updates borrowing mix in Q3 FY26 to\n~13% and points to ~7% (industry 6%-7%) as a medium-term reduction lever."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_069",
+          "grade": 1,
+          "quote": "you had said that you have\nabout 500 billion of expensive worthwhile limited debt that will mature\nin 2026.",
+          "reason": "Analyst question connecting Q4 FY25's 500 billion maturity\nfigure to 20-F debt and liability management in Q1 FY26."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q2_024",
+          "quote": "annual report reflects the\nmaturity profile of this over the next few years.",
+          "reason": "Deferral in Q2\nFY26 to the annual report without providing borrowing share or maturity\nmanagement details."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_044",
+          "quote": "The merger\nbenefits come a lot on the P&L through the cost of funds because you replace the\nborrowings",
+          "reason": "Mentions replacing borrowings generally as an ROA driver\nwithout giving figures or debt maturity strategy."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q1_085",
+          "quote": "the modified duration will be about a year or 1.3\nyears.",
+          "reason": "Refers to the duration of fixed-rate liabilities/deposits\nbroadly rather than legacy debt maturities or borrowing mix."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q11",
+      "query": "What were HDFC Bank's exact quarterly\nreported core Net Interest Margin (NIM) and Return on Assets (ROA) percentages\nin each of Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "unanswerable",
+      "difficulty": "hard",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "The\ntranscripts do not disclose HDFC Bank's exact quarterly reported core Net\nInterest Margin (NIM) or Return on Assets (ROA) percentages for Q1 FY26, Q2\nFY26, or Q3 FY26. Management states an exact core NIM only for Q4 FY25 (3.46%)\nand refers elsewhere only to sequential NIM changes (such as an ~8 bps\ncompression in Q2 FY26) and multi-quarter ROA ranges (1.85% to 1.95% over the\nprior eight quarters as of Q2 FY26).",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY25_Q4_008",
+          "quote": "March quarter was 3.44; now on a\ncore basis, 3.46; last quarter was 3.43 and so on",
+          "reason": "Provides Q4 FY25\ncore NIM (3.46%) and prior-period NIMs, not Q1-Q3 FY26 NIM or ROA."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_004",
+          "quote": "we did see NIM compress by about 8\nbasis points.",
+          "reason": "States only the sequential NIM compression in Q2 FY26\nwithout disclosing the reported NIM level or ROA."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_044",
+          "quote": "yes, we are between 1.8% to 1.85% to 1.95%. That\nis where we have operated over the last eight quarters or so",
+          "reason": "Provides an eight-quarter historical ROA band rather than exact quarterly ROA\nfigures for Q1, Q2, and Q3 FY26."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q12",
+      "query": "What were HDFC Bank's exact year-on-year period-end total deposit growth rates\nand standalone CASA ratios in Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "unanswerable",
+      "difficulty": "medium",
+      "companies": [
+        "hdfc"
+      ],
+      "reference_answer": "The transcripts do not provide HDFC Bank's exact\nyear-on-year period-end total deposit growth rates or standalone CASA ratios for\nQ1 FY26, Q2 FY26, or Q3 FY26. Instead, management discloses FY25 period-end and\naverage deposit growth (15.8% and 16% YoY, respectively), Q2 FY26 average\ndeposit growth (~15% YoY), qualitative or bracketed segment deposit growth rates\nin Q3 FY26, and the post-merger day-zero CASA ratio of 37.5%-38% from\nJuly 2023.",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "hdfc_FY26_Q1_024",
+          "quote": "So, 41 to 38 is or 37.5, 38 is where we settled\ndown on that.",
+          "reason": "Gives the July 2023 post-merger day-zero CASA ratio\nadjustment rather than Q1-Q3 FY26 CASA ratios."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q2_029",
+          "quote": "averages, I think we have grown really decently\nwell at about 15% year-on-year.",
+          "reason": "Reports Q2 FY26 average deposit\ngrowth (~15% YoY) while explicitly contrasting it with period-end figures."
+        },
+        {
+          "chunk_id": "hdfc_FY26_Q3_052",
+          "quote": "if you look at the institutional\ntypes, they were in the mid-single digits, right.",
+          "reason": "Gives growth\nbrackets for deposit sub-segments in Q3 FY26 rather than exact total period-end\ndeposit growth or CASA ratio."
+        }
+      ]
+    }
+  ]
+}

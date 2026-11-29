@@ -1,0 +1,891 @@
+{
+  "run_mode": "cross_document",
+  "queries": [
+    {
+      "query_id": "cross_q01",
+      "query": "How did Reliance Industries' telecom arm (Jio) progress on total\nsubscribers, 5G users, and ARPU from Q4 FY25 through Q3 FY26, and what drove the\nARPU gains across those quarters?",
+      "query_type": "cross_document",
+      "difficulty": "easy",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "From Q4 FY25 to Q3 FY26, Jio's total subscriber base expanded from 488.2\nmillion (6.1 million net adds in Q4 FY25) to 498.1 million in Q1 FY26 (9.9\nmillion net adds), 506.4 million in Q2 FY26 (8.3 million net adds), and 515.3\nmillion in Q3 FY26 (8.9 million net adds). Over the same period, its 5G user\nbase grew from 191 million in Q4 FY25 to 210 million in Q1 FY26, 234 million in\nQ2 FY26, and over 253 million in Q3 FY26. ARPU increased steadily from ₹206.2 in\nQ4 FY25 to almost ₹209 in Q1 FY26, ₹211.4 in Q2 FY26, and ₹213.7 in Q3 FY26.\nManagement attributed the Q4 FY25 and Q2 FY26 gains to flow-through from the\nprior tariff hike along with higher data usage and 5G plan upgrades, whereas Q3\nFY26 ARPU growth (up ~1% QoQ and 5–5.5% YoY) was entirely organic—driven by\ncustomer mix, tariff plan upgrades, and additional offerings with no tariff\nhike.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY25_Q4_002",
+          "grade": 2,
+          "quote": "have 191 million 5G subscribers and ARPU at ₹ 206 plus at 13.5%.",
+          "reason": "CFO summary reporting Q4 FY25 5G subscriber count and ARPU level."
+        },
+        {
+          "chunk_id": "reliance_FY25_Q4_003",
+          "grade": 2,
+          "quote": "ARPUs at ₹ 206.2 so\na little bit of flow through of the tariff increase",
+          "reason": "Provides Q4\nFY25 total subscribers (488.2M), 5G users (191M), ARPU (₹206.2), and Q4\ndrivers."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_006",
+          "grade": 2,
+          "quote": "We\ncrossed 200 million 5G subscribers. So once again, by the end of the quarter, we\nwere at 210 million 5G users",
+          "reason": "Reports Q1 FY26 total subscribers\n(498.1M), 5G users (210M), and ARPU (almost ₹209)."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_003",
+          "grade": 2,
+          "quote": "234 million of these subscribers\nare 5G users. 21 million net additions in 5G users in this quarter as well.",
+          "reason": "Reports Q2 FY26 total subscribers (506.4M), 5G users (234M), ARPU\n(₹211.4), and usage/5G upgrade drivers."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_002",
+          "grade": 2,
+          "quote": "customer addition strong at\nabout 9 million, taking the total to about 515 million customers.",
+          "reason": "CFO summary reporting Q3 FY26 net subscriber additions and total subscriber\nbase."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_003",
+          "grade": 2,
+          "quote": "ARPUs\nat 213.7. So, improvement in ARPU. There is no impact of tariff increase in any\nof this.",
+          "reason": "Reports Q3 FY26 total subscribers (515.3M), 5G users\n(253M+), ARPU (₹213.7), and organic ARPU drivers."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_036",
+          "grade": 2,
+          "quote": "1% increase in ARPU, over the last\nyear it has gone up by almost 5%, 5.5%",
+          "reason": "Elaborates on Q3 FY26\nsequential and year-on-year organic ARPU growth."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_035",
+          "grade": 1,
+          "quote": "Jio's growth is very strong, but\nARPU growth is 1% sequentially, so any comments on tariff hike?",
+          "reason": "Analyst question prompting management's explanation of Q3 FY26 ARPU growth."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_005",
+          "quote": "Within a\nshort period of three and a half months, on today's date, we have got 280\nmillion paid subscribers.",
+          "reason": "Reports JioStar media paid subscribers\nrather than Jio wireless subscribers."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_002",
+          "quote": "If you look at the number of customers close to 500 million or the\nnumber of homes, we are in.",
+          "reason": "High-level summary lacking exact Q1\nsubscriber, 5G, and ARPU figures."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_011",
+          "quote": "We are nudging consumers to consume more and happily pay more but no\nimmediate plans for the tariff.",
+          "reason": "Discusses future tariff hike plans\nrather than reported Q4 FY25–Q3 FY26 subscriber and ARPU progression."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q02",
+      "query": "How did Reliance Industries' FMCG business\n(RCPL) revenue and its demerger from Reliance Retail progress across Q1 FY26, Q2\nFY26, and Q3 FY26, and how did the demerger affect Reliance Retail's Q3 FY26\nreported results?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "In Q1 FY26,\nReliance's FMCG business (RCPL) recorded ₹4,400 crore in revenue (2x YoY), and\nmanagement announced it was being demerged from Reliance Retail (RRVL) into a\ndirect subsidiary of Reliance Industries, pending regulatory approvals with\nidentical shareholding replicated. In Q2 FY26, FMCG revenue rose to ₹5,300–5,400\ncrore (again doubling YoY), and NCLT approval was received with the demerger\nexpected in November pending the written order. The demerger became effective on\nDecember 1, 2025, during Q3 FY26, when RCPL generated over ₹5,000 crore in\nrevenue (+60% YoY; ₹15,000 crore YTD). Because RCPL ceased to be part of\nReliance Retail from December 1, one month of RCPL's revenue and EBITDA exited\nReliance Retail's Q3 FY26 headline numbers, making Q3 FY26 retail revenue growth\n(+8.1% gross) non-comparable on a like-for-like basis.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY26_Q1_002",
+          "grade": 2,
+          "quote": "Last year's numbers\nyou saw 11,500 but even this quarter it is 4,400 Crores which is 2x bigger.",
+          "reason": "Reports Q1 FY26 FMCG revenue of ₹4,400 crore."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_007",
+          "grade": 2,
+          "quote": "This business is being demerged.\nIt is in the process of being demerged out of Reliance Retail into a subsidiary\nof Reliance Industries.",
+          "reason": "Reports Q1 FY26 FMCG revenue and announces\nthe demerger into an RIL subsidiary."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_031",
+          "grade": 2,
+          "quote": "Not yet, it is under regulatory approvals. So once the\nregulatory approvals are in place, then the business will get demerged out.",
+          "reason": "Clarifies in Q1 FY26 that the demerger is awaiting regulatory\napprovals."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_033",
+          "grade": 2,
+          "quote": "Today\nit is 100% sub of RRVL, it will just move out and shareholding will get\nreplicated.",
+          "reason": "Explains that RRVL shareholding will be replicated upon\ndemerger."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_002",
+          "grade": 2,
+          "quote": "The\nNCLT approval has come through so this is something that the de-merger will\nhappen in November",
+          "reason": "Reports Q2 FY26 FMCG revenue (₹5,300 crore) and\nNCLT approval status."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_004",
+          "grade": 2,
+          "quote": "2x growth on a Y-O-Y basis for H1, Q2 was Rs.5400 Crores of top line,\nso pretty strong growth.",
+          "reason": "Reports Q2 FY26 FMCG top line of ₹5,400\ncrore."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_002",
+          "grade": 2,
+          "quote": "On the\nFMCG side, the demerger happened on 1st December. And we are at more than 5,000\nCrores of turnover",
+          "reason": "Confirms December 1 demerger date and Q3 FY26\nFMCG turnover above ₹5,000 crore."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_004",
+          "grade": 2,
+          "quote": "And then the third part is the RCPL demerger, which was\neffective during the quarter. So RCPL's entire revenue was included in Q2.",
+          "reason": "Explains that RCPL revenue exited Reliance Retail during Q3 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_005",
+          "grade": 2,
+          "quote": "So RCPL became the\ndirect subsidiary of RIL from 1st December 2025. We continue our momentum for\nthis quarter; we added 5,000 Crores as revenue.",
+          "reason": "Confirms RCPL\nbecame a direct RIL subsidiary on December 1, 2025, with ₹5,000 crore Q3 revenue\nand ₹15,000 crore YTD."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_011",
+          "grade": 2,
+          "quote": "on the headline side our RCPL revenue, which is going on, so it is not\na like-for-like comparison when you are doing it.",
+          "reason": "Notes RCPL\nexclusion makes Q3 FY26 Retail revenue non-like-for-like."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_055",
+          "grade": 2,
+          "quote": "From a revenue perspective, there\nis a month of revenue which has gone out, out of RRVL it was there",
+          "reason": "Specifies that one month of RCPL revenue exited RRVL in Q3 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_068",
+          "grade": 2,
+          "quote": "No, it is a number\nwhich is going out. It is a number as well.",
+          "reason": "Confirms FMCG EBITDA\nalso exited Reliance Retail's Q3 FY26 results."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_030",
+          "grade": 1,
+          "quote": "And FMCG when you mentioned that,\nyou know, now the demerger process is it done or it is not yet?",
+          "reason": "Analyst question prompting Q1 FY26 demerger status update."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_067",
+          "grade": 1,
+          "quote": "well as I am adding one more which\nis EBITDA from FMCG going away, is there any big number",
+          "reason": "Analyst\nquestion on the Q3 FY26 FMCG EBITDA exit."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_004",
+          "quote": "Consumer brands business is the\nfastest growing FMCG business in India. We have achieved almost ₹ 11,450 crore\nof sales",
+          "reason": "Covers FY25 full-year FMCG sales prior to the Q1–Q3 FY26\ndemerger timeline."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_035",
+          "quote": "See we do\nnot give the breakup between that but overall, with the growth in quick commerce\nthat number has increased",
+          "reason": "Discusses digital commerce share of\nretail revenue rather than RCPL demerger."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_071",
+          "quote": "So when you look at it on an aggregate the\nlabour code obviously there is an impact on gratuity",
+          "reason": "Addresses the\nlabour code impact on Q3 FY26 Retail P&L rather than the RCPL demerger."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q03",
+      "query": "How did Reliance Industries' quick commerce\n(JioMart) strategy regarding dark stores, pin-code coverage, and daily order\nvolumes evolve from Q4 FY25 to Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "In Q4 FY25, Reliance Retail relied on 2,000+ existing stores covering 4,000+\npin codes for sub-30-minute delivery (exit daily orders up 2.4x QoQ and average\ndaily orders up 62% YoY) and stated it might selectively open dark stores only\nin 'dark pockets' with high volume. By Q1 FY26, coverage expanded to 4,300 pin\ncodes across 1,000+ cities with daily orders up 68% QoQ (+175% YoY), and\nmanagement began actively rolling out dark stores in the top 10 cities\n(contribution-margin positive from day one) to supplement its store backbone. In\nQ2 FY26, reach grew to 5,000+ pin codes across 1,000+ cities using 3,000+\ngrocery stores plus around 600 operational dark stores in dense urban pockets,\ndriving 40–42% QoQ (+200% YoY) daily order growth. By Q3 FY26, JioMart\nmaintained 5,000+ pin codes across 1,000+ cities, expanded to roughly 800 dark\nstores (under 30% of its ~3,000-store quick commerce network), and reached a 1.6\nmillion+ daily orders run rate in December (+53% QoQ, +360% YoY).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY25_Q4_004",
+          "grade": 2,
+          "quote": "We have almost 2,000 plus stores which are on the network, covering more\nthan 4,000 plus pin codes.",
+          "reason": "Reports Q4 FY25 store reach, pin\ncodes, 2.4x QoQ exit orders, and +62% YoY average daily orders."
+        },
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "grade": 2,
+          "quote": "There are some dark\npockets where we will set up dark stores also, wherever there is a genuine\nrequirement",
+          "reason": "States Q4 FY25 conditional plan to add dark stores only\nin underserved high-volume pockets."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_007",
+          "grade": 2,
+          "quote": "We have the largest coverage across 1000 plus cities, 4300\npin codes and every quarter we will continue to expand this.",
+          "reason": "Reports Q1 FY26 coverage (1,000+ cities, 4,300 pin codes) and +68% QoQ / +175%\nYoY daily order growth."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_023",
+          "grade": 2,
+          "quote": "We have rolled out quite a few in the top 10 cities already. So, the\ndark stores will come.",
+          "reason": "Confirms active rollout of dark stores in\ntop 10 cities in Q1 FY26 to supplement walk-in stores."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_025",
+          "grade": 2,
+          "quote": "dark stores are in places where\nthe order volumes are high and dark stores are a positive contribution margin\nfrom day one.",
+          "reason": "Explains Q1 FY26 dark store placement criteria and\nunit economics."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_004",
+          "grade": 2,
+          "quote": "Quick Commerce offering, which is now available in 5000 plus pin codes\nacross 1000 plus cities.",
+          "reason": "Reports Q2 FY26 pin-code reach and +42%\nQoQ / +200% YoY daily order growth."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_049",
+          "grade": 2,
+          "quote": "We are up 40% on a quarter-on-quarter basis. We are\nscaling up that offering pretty significantly. We are investing in dark\nstores.",
+          "reason": "Reiterates Q2 FY26 QoQ order growth and dark store\ninvestment."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_051",
+          "grade": 2,
+          "quote": "See,\nwe have about 600 dark stores which are already operational. And we are opening\nmore as well.",
+          "reason": "Gives Q2 FY26 operational dark store count of ~600."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_066",
+          "grade": 2,
+          "quote": "5,000 plus pin\ncodes, 1,000 plus cities, the dark stores are more in the bigger cities where\nthere are big gaps",
+          "reason": "Details Q2 FY26 mix of 3,000+ grocery stores and\ncity-focused dark stores."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_002",
+          "grade": 2,
+          "quote": "we have now 1.6 million orders run rate that is what we are doing, and\nvery much on track to be the second largest QC player.",
+          "reason": "Reports Q3\nFY26 1.6 million daily orders run rate."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_004",
+          "grade": 2,
+          "quote": "we ended the quarter at 1.6\nmillion. On a quarter-on-quarter basis, the growth was 53% in terms of number of\norders",
+          "reason": "Reports Q3 FY26 exit order volume, +53% QoQ/+360% YoY\ngrowth, 5,000+ pin codes, and 3,000+ total network stores."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_051",
+          "grade": 2,
+          "quote": "So number of dark stores we have\nabout 800 as of now, the total store count I mentioned",
+          "reason": "Gives Q3\nFY26 dark store count of ~800 (<30% of the ~3,000-store quick commerce\nnetwork)."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_002",
+          "quote": "And a lot of focus on quick commerce and Dinesh will talk to you about\nwhat we are doing on quick commerce.",
+          "reason": "Brief introductory pointer\nwith no operational metrics or dark store details."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_006",
+          "quote": "While it is a specific example given here on\nquick commerce, dark stores, but a lot of similar use cases",
+          "reason": "Refers\nto Jio selling enterprise telecom/Wi-Fi connectivity to quick commerce dark\nstores, not JioMart's own dark stores."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_053",
+          "quote": "We are pretty uniquely positioned in the way that we are able to\nleverage our existing network of 2500, 3000 stores to do quick commerce",
+          "reason": "Discusses quick commerce margin economics rather than dark store\ncounts, pin codes, or daily order volumes."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q04",
+      "query": "How did Reliance Industries' media venture JioStar perform in terms of\noperating revenue, EBITDA, and monthly active users across Q1 FY26, Q2 FY26, and\nQ3 FY26, and what drove the sharp EBITDA margin expansion in Q2 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Reliance\nIndustries"
+      ],
+      "reference_answer": "In the IPL-led Q1 FY26 quarter, JioStar\nrecorded 460 million average MAUs (287 million paid subscribers), ₹9,600 crore\nin operating revenue (~₹9,900 crore turnover), and nearly ₹1,000 crore in EBITDA\n(PBT of ₹583 crore, 10.6% margin). In the post-IPL Q2 FY26 quarter, JioStar\nretained 400 million MAUs and posted ₹6,179 crore in revenue, while EBITDA\njumped to ₹1,738 crore with a record 28.1% margin (PAT ₹1,326 crore). Management\nattributed the Q2 margin surge to seasonal OpEx amortization—since IPL operating\nexpenses were concentrated in Q1—alongside tight cost control, strong TV and\ndigital subscription revenue, and strong digital ad sales led by higher-yielding\nconnected TV (CTV) monetization. In Q3 FY26, even without IPL, MAUs\nrebounded 13% QoQ to 450 million, generating ₹6,896 crore in operating revenue\nand ₹1,303 crore in EBITDA.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY26_Q1_002",
+          "grade": 2,
+          "quote": "with 460 million MAUs and the fact\nthat during IPL we had about 287 million paid",
+          "reason": "Reports Q1 FY26 MAUs\n(460M), turnover (~₹9,900 crore), and EBITDA (~₹1,000 crore)."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_008",
+          "grade": 2,
+          "quote": "we had a strong performance which\nwas led by monetization and better control on costs, with revenue from\noperations at 9,600 Crores.",
+          "reason": "Reports Q1 FY26 operating revenue\n(₹9,600 crore), PBT (₹583 crore), and 460M MAUs."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_002",
+          "grade": 2,
+          "quote": "very impressive set of numbers\nwith 400 million MAUs that we have and a sharp jump in EBITDA too.",
+          "reason": "Highlights Q2 FY26 400M MAUs and sharp EBITDA jump."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_005",
+          "grade": 2,
+          "quote": "If you look at our EBITDA\nmargins 28.1% which is really gold standard within the media world. Our revenue\nof Rs.6179 Crores",
+          "reason": "Provides Q2 FY26 revenue (₹6,179 crore), EBITDA\n(₹1,738 crore), 28.1% margin, and cost/subscription/digital ad drivers."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_074",
+          "grade": 2,
+          "quote": "Look, the last quarter\nwas the IPL. So, all of the IPL OpEx comes over there. So, there's a seasonal\namortization thing which.",
+          "reason": "Explains Q2 QoQ margin jump due to IPL\nOpEx amortization sitting in Q1."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_088",
+          "grade": 2,
+          "quote": "And CTV monetization for us is much higher and that is\nwhere you are seeing this growth.",
+          "reason": "Highlights higher CTV\nmonetization supporting Q2 ad revenue and margins."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_002",
+          "grade": 2,
+          "quote": "Media continues to do\nexceptionally well, and even though it was not the sports season and MAUs at\nabout 450 million.",
+          "reason": "Reports Q3 FY26 MAUs of ~450 million outside\npeak sports season."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_006",
+          "grade": 2,
+          "quote": "If you look at it, our average monthly active users is 450 million.\nThis is a 13% growth over the previous quarter.",
+          "reason": "Reports Q3\nFY26 450M MAUs, ₹6,896 crore operating revenue, and ₹1,303 crore EBITDA."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_073",
+          "grade": 1,
+          "quote": "And on media, there is\nthis big jump, Q-O-Q, in margins. Is there something about OpEx amortization or\nanything",
+          "reason": "Analyst question prompting the IPL OpEx amortization\nexplanation."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_005",
+          "quote": "from the time we launched is 9,497 crore with a EBITDA of 266 crore.",
+          "reason": "Reports JioStar financials for the post-merger Q4 FY25 period rather\nthan Q1–Q3 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "quote": "And also\nyour margins are only 3%. How quickly with whatever growth ambition you have, do\nyou see that catching up",
+          "reason": "Discusses Q4 FY25 3% margins rather than\nthe Q1–Q3 FY26 trajectory."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_089",
+          "quote": "IPL gets us Crores of people we had 600 million odd last quarter, so not really\ncomparable",
+          "reason": "Refers to total IPL reach (600M+) rather than quarterly\naverage MAUs, revenue, or EBITDA."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q05",
+      "query": "How did Reliance Industries' planned capacities for battery manufacturing and\nKutch renewable power generation change between Q4 FY25 and Q3 FY26, and what\nsolar PV manufacturing milestones were achieved over that period?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Reliance\nIndustries"
+      ],
+      "reference_answer": "Between Q4 FY25 and Q3 FY26, Reliance\nIndustries substantially raised its New Energy capacity targets. Battery\nmanufacturing expanded from a 30 GWh plan in Q4 FY25 to 40 GWh in Q2 FY26, and\nin Q3 FY26 management announced that Phase 1 of 40 GWh will be scaled up to 100\nGWh. Similarly, Kutch renewable power generation capacity increased from\nsupporting ~150 billion units of electricity in Q4 FY25 (125 GW potential\nacross 700,000 acres cited in Q1 FY26) to 300 billion units of round-the-clock\npower across its 550,000-acre Kutch site (125–150 GWp solar) in Q3 FY26. On\nsolar PV manufacturing, Reliance commissioned its first 1 GW HJT solar module\nline (720 Wp) in Q4 FY25, scaled to four module lines by Q2 FY26 alongside\nannouncing expansion from 10 GWp to 20 GWp, and by Q3 FY26 had fully completed\nand commissioned both Phase 1 module and Phase 1 cell factories (10 GWp,\nachieving 94–95% module yield and ALMM certification) as well as a pilot ingot\nand wafer line.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "grade": 2,
+          "quote": "We are also focused on 30 gigawatts of battery\nmanufacturing.",
+          "reason": "Establishes Q4 FY25 targets of 30 GWh battery, 150B\nunits in Kutch, and first 1 GW solar module line."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_002",
+          "grade": 2,
+          "quote": "where we have access to 700,000\nacres of land, which means that technically you are in a position to have 125\ngigawatts of production.",
+          "reason": "States Q1 FY26 Kutch land and 125 GW\nproduction potential."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_009",
+          "grade": 2,
+          "quote": "in next quarter or so we will start commissioning our cell\nmanufacturing.",
+          "reason": "Confirms module factory operationalized and cell\ncommissioning timeline in Q1 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_002",
+          "grade": 2,
+          "quote": "we are on track in terms of both the panel production in\nterms of being ready with the first line for cells",
+          "reason": "Notes Q2 FY26\nreadiness for first solar cell line alongside panel production."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_009",
+          "grade": 2,
+          "quote": "We started with an\nannouncement of 10 gigawatt-peak, which we are now scaling up to 20 gigawatt of\nsolar PV module production",
+          "reason": "Reports 4 module lines commissioned, 10\nto 20 GWp solar scaling, and 40 GWh battery capacity in Q2 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_008",
+          "grade": 2,
+          "quote": "Our first phase\nis 40-gigawatt hour, and we are expanding it to 100-gigawatt hour.",
+          "reason": "Reports Module & Cell Phase 1 commissioned, pilot ingot/wafer\ncommissioned, 40→100 GWh battery expansion, and 300B units Kutch target."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_027",
+          "grade": 2,
+          "quote": "We are increasing our\ncapacity.",
+          "reason": "Confirms the increase in Kutch generation target\nfrom 150B to 300B units."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_026",
+          "grade": 1,
+          "quote": "Second question is on your generation, so you mentioned that 300\nbillion units you are targeting, previously I think it was 150 billion units",
+          "reason": "Analyst question highlighting the jump from 150B to 300B units."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY26_Q2_054",
+          "quote": "we have\nsecured all the equipment for our first phase of cell manufacturing.",
+          "reason": "Addresses battery cell equipment procurement rather than GWh targets, Kutch\npower, or solar PV milestones."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_040",
+          "quote": "From our perspectives, Rs.75,000 crores was effectively committed for\nour manufacturing ecosystem.",
+          "reason": "Discusses capital expenditure\ncommitment rather than GWh/billion-unit capacity targets or solar\ncommissioning."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_075",
+          "quote": "One, HJT as a\ntechnology itself has a lower silver consumption than TOPCon and IBC Tech\nprogresses.",
+          "reason": "Discusses silver supply chain risk for HJT cells rather\nthan capacity expansion or commissioning milestones."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q06",
+      "query": "How did Reliance Industries' commentary on the timing and\nregulatory readiness of a Jio Platforms IPO shift between Q4 FY25 and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Reliance\nIndustries"
+      ],
+      "reference_answer": "In Q4 FY25, Jio management declined to\nprovide any comment on an IPO timeline, stating simply that they would announce\nwhen they launch an IPO process and would make no comment before then. By Q3\nFY26, management's stance shifted markedly: Anshuman Thakur stated that Jio is\nactively working on the IPO internally, is only awaiting the final government\nnotification (assuming alignment with SEBI's recommendations) to finalize and\ninitiate the process, described the IPO as 'imminent now,' and added that it\n'should happen in the next few months for sure.'",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "grade": 2,
+          "quote": "Someday we will come\nand tell you now we are going to launch an IPO process. Before that, there is no\ncomment.",
+          "reason": "Captures Q4 FY25 Q&A where management declined to comment\non any Jio IPO timeline."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_062",
+          "grade": 2,
+          "quote": "the Jio IPO, internally we are working on it of course, we are\nawaiting the new notification to come from the government",
+          "reason": "Details\nQ3 FY26 internal preparation, pending government notification/SEBI alignment,\nand expectation that the IPO will happen in the next few months."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_061",
+          "grade": 1,
+          "quote": "Any update on the JPL\nIPO progress you want to share that is number one?",
+          "reason": "Analyst question\nasking for a JPL IPO update in Q3 FY26."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY26_Q1_031",
+          "quote": "Not yet, it is under regulatory approvals. So\nonce the regulatory approvals are in place, then the business will get demerged\nout.",
+          "reason": "Concerns regulatory approvals for the RCPL FMCG demerger, not\nthe Jio IPO."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_022",
+          "quote": "Cannot comment\non it right now, but we are seeing a lot of intent, lot of demand, so we are\nworking on that.",
+          "reason": "Refusal to comment on commercial global tech-stack\ndeals rather than the Jio IPO."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_036",
+          "quote": "So, on the first one really no comments on tariff at this point in\ntime no such plans, we are quite happy with the traction",
+          "reason": "Declines\nto comment on telecom tariff hike timing rather than the Jio IPO."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q07",
+      "query": "Across the Q2 FY26 and Q3 FY26 calls, how did\nReliance Industries delineate asset ownership, capital expenditure, and\ngo-to-market roles among RIL, Reliance Intelligence, Jio Platforms (JPL), and\nJDFPL for AI, data centers, and fiber connectivity?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "Across Q2 FY26 and Q3 FY26, management clarified that RIL\nand its 100%-owned subsidiary Reliance Intelligence bear the heavy capital\nexpenditure for AI infrastructure, GPUs, data centers (including the Jamnagar\nGCP region), and AI product development—with data center hard assets housed in\nRIL or Reliance Intelligence. Jio Platforms (JPL) does not incur data center or\nGPU capex; instead, JPL acts as the asset-light customer-facing and cloud\nservice provider (such as Jio AI Cloud and MeghRaj), leasing data center space\nand GPUs from RIL or Reliance Intelligence via long-term lease arrangements and\nadding Reliance Intelligence's AI layer on top while remaining free to partner\nwith external AI firms like Google, Meta, or OpenAI. For DC-to-DC fiber\nconnectivity, dark fiber is owned by JDFPL, while RJIL provides the connectivity\nservice to customers (leasing dark fiber from JDFPL on the back end when needed,\nunless a licensed customer contracts directly with JDFPL).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY26_Q2_003",
+          "grade": 2,
+          "quote": "In Reliance\nIntelligence, we have created a company as a 100% subsidiary of RIL, which will\nutilize all of this",
+          "reason": "Introduces Reliance Intelligence as a 100% RIL\nsubsidiary funding AI capex/infrastructure while going to market through Jio."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_018",
+          "grade": 2,
+          "quote": "So, the Reliance\nIntelligence Company is going to develop, invest in whatever is required to\ncreate intelligence products",
+          "reason": "Confirms compute and GPU investments\nreside in Reliance Intelligence."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_020",
+          "grade": 2,
+          "quote": "So, Jio is going to develop its own products, and it is\ngoing to work with Reliance Intelligence to bring those solutions to the\nmarket.",
+          "reason": "Explains Jio's role as go-to-market user with an open slate\nto work with Reliance Intelligence and third-party AI firms."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_025",
+          "grade": 2,
+          "quote": "Yes, so the DC investments are\ngoing to be part of Reliance Intelligence. The infrastructure will be the\ncomponents, something might be in RIL directly",
+          "reason": "Clarifies DC and GCP\ninvestments sit in Reliance Intelligence or RIL directly."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_043",
+          "grade": 2,
+          "quote": "It benefits because it now does\nnot have to invest a lot of capital. And this is all fairly capex heavy play",
+          "reason": "Explains how JPL avoids heavy capex while acting as the go-to-market\nchannel."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_045",
+          "grade": 2,
+          "quote": "Reliance Intelligence will of course have an ability to work with Jio, but it\ncan do itself",
+          "reason": "Clarifies Reliance Intelligence can also take\nproducts to market independently without exclusive restriction to JPL."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_047",
+          "grade": 2,
+          "quote": "No, so JPL is not\ninvesting in data centers, so I just want you to be clear about that.",
+          "reason": "Explicitly confirms JPL does not invest in data center capex."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_047",
+          "grade": 2,
+          "quote": "Jio can choose the\nservices that it wants to offer and those could be coming in from the Reliance\nIntelligence side",
+          "reason": "Reiterates Jio's flexibility to source AI\nservices from Reliance Intelligence or partners at no cost/as a revenue\nopportunity."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_062",
+          "grade": 2,
+          "quote": "Now\nRJIL well in the back end go and lease some more dark fiber from JDFPL because\nthe dark fiber belongs to JDFPL",
+          "reason": "Delineates JDFPL (dark fiber owner)\nvs RJIL (connectivity service provider) and Jio's core cloud vs Reliance\nIntelligence's AI layer."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_064",
+          "grade": 2,
+          "quote": "Capex will be RIL or Reliance Intelligence. Service provision will be\ndone by JPL; it will be asset-light service.",
+          "reason": "Clearly splits capex\n(RIL/Reliance Intelligence), asset-light cloud/GPU leasing service (JPL), and AI\nproduct development (Reliance Intelligence)."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_017",
+          "grade": 1,
+          "quote": "Now Reliance Intelligence is all\nabout DC or GPU as a service, will it reside in Jio or it will be in Reliance\nIntelligence",
+          "reason": "Analyst question asking about DC/GPU entity\nplacement."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_042",
+          "grade": 1,
+          "quote": "how\nshould we think about the advantages which your platforms will have from the\ninvestments which the group is making in data centers",
+          "reason": "Analyst\nquestion on how JPL leverages group DC and AI investments."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_061",
+          "grade": 1,
+          "quote": "whether this business will sit in\nJPL or will it sit in the fiber in where the revenue will sit?",
+          "reason": "Analyst question on DC-to-DC fiber connectivity and sovereign cloud entity\nsplit."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_063",
+          "grade": 1,
+          "quote": "Setting\nup the GPUs or Reliance Intelligence will be by your GPUs?",
+          "reason": "Analyst\nquestion prompting clarification on GPU ownership and leasing."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY26_Q1_006",
+          "quote": "And with our\nown Jio Cloud for consumers that we launched, and with over 35 million active\nusers there.",
+          "reason": "Describes consumer Jio Cloud in Q1 FY26 before\nReliance Intelligence was introduced."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_027",
+          "quote": "first phase of the GCP project itself and that will evolve into little\nover 100 megawatt over the next two years",
+          "reason": "Covers data center\nmegawatt capacity rather than corporate entity roles or capex ownership."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_003",
+          "quote": "every Jio 5G user today gets\naccess to 18-month subscription on the Gemini Pro plan",
+          "reason": "Describes\nthe consumer Gemini Pro bundle rather than RIL/Reliance Intelligence/JPL/JDFPL\nownership structure."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q08",
+      "query": "How did\nReliance Industries' Oil & Gas (E&P) gas ceiling price, combined KG-D6 and CBM\nproduction volume, and EBITDA trend across Q1 FY26, Q2 FY26, and Q3 FY26\ncompared with the H2 FY25 ceiling price?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "After benefiting from a $10.16 gas ceiling price in H2 FY25\n(Q4 FY25 call), Reliance's KG-D6 ceiling price was revised down to $10.04 for H1\nFY26 (Q1 FY26) and further lowered to $9.72 for H2 FY26 (reflected in Q2 and Q3\nFY26). Over Q1–Q3 FY26, combined KG-D6 and CBM gas production edged down due to\nnatural field decline in KG-D6 (and planned Q1 maintenance shutdowns), moving\nfrom ~27.5 MMSCMD (with ~19,300 bpd condensate) in Q1 FY26 to 26.5 MMSCMD\n(with 17,300 bpd condensate) in Q3 FY26. Consequently, E&P EBITDA trended\nslightly lower on lower volumes and lower ceiling prices—moving from slightly\nlower QoQ in Q1 FY26 to stable at roughly ₹5,000 crore in Q2 FY26, and slightly\nabove ₹4,850 crore in Q3 FY26.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY25_Q4_006",
+          "grade": 2,
+          "quote": "We did have the benefit of $10.16\na ceiling price in the second half of the year",
+          "reason": "Provides H2 FY25\nceiling price ($10.16) and revision to $10.04."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_002",
+          "grade": 2,
+          "quote": "And for upstream, it has been more\nsideways, little bit of reduction in the more natural decline of from the\nKGD6.",
+          "reason": "Summarizes Q1 FY26 upstream performance and KG-D6 natural\ndecline."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_003",
+          "grade": 2,
+          "quote": "we are\nstill producing on a combined basis around 27 and a half million standard cubic\nmeters",
+          "reason": "Provides Q1 FY26 $10.04 ceiling price, ~27.5 MMSCMD combined\noutput, ~19,300 bpd condensate, and slightly lower EBITDA."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_002",
+          "grade": 2,
+          "quote": "Upstream has been more stable at\nabout 5,000 Crores of EBITDA. A little bit lower on account of production",
+          "reason": "Reports Q2 FY26 upstream EBITDA at ~₹5,000 crore."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_006",
+          "grade": 2,
+          "quote": "the ceiling price was notified and\nit is $9.72 in the half going ahead.",
+          "reason": "Reports the $9.72 ceiling\nprice for H2 FY26 and flat QoQ / lower YoY EBITDA."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_002",
+          "grade": 2,
+          "quote": "And the EBITDA on E&P was lower on\nthe back of lower volumes and a bit on the price side.",
+          "reason": "Notes Q3\nFY26 E&P EBITDA decline due to lower volumes and prices."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_007",
+          "grade": 2,
+          "quote": "KG D6 combined with CBM, we are\nproducing about 26 and a half MMSCMD.",
+          "reason": "Reports Q3 FY26 EBITDA\n(~₹4,850+ crore), 26.5 MMSCMD production, 17,300 bpd condensate, and $9.72\nceiling price."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_002",
+          "quote": "Oil and gas was impacted with lower production.",
+          "reason": "Refers\nonly to Q4 FY25 oil and gas performance without ceiling prices or Q1–Q3 FY26\nfigures."
+        },
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "quote": "He is trying very\nhard to arrest this pace of decline.",
+          "reason": "Discusses profit petroleum\nshare and future workovers in Q4 FY25 Q&A rather than Q1–Q3 FY26 ceiling prices\nor EBITDA."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_004",
+          "quote": "We are talking of\ntotal EBITDA of 14,511 crores.",
+          "reason": "Reports O2C segment EBITDA rather\nthan upstream E&P EBITDA."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q09",
+      "query": "Compare\nReliance Industries' O2C EBITDA, refinery/feedstock throughput, and Jio-bp\nretail outlet count and petrol/diesel market shares across Q1 FY26, Q2 FY26, and\nQ3 FY26, noting the key cost or operational headwinds cited in each quarter.",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Reliance\nIndustries"
+      ],
+      "reference_answer": "In Q1 FY26, O2C EBITDA was ₹14,511 crore\n(+10.8% YoY) on throughput of 19.1 MMT, constrained by a planned maintenance and\ninspection (M&I) shutdown of a crude unit and diesel hydrotreater, volatile\nfreight, and higher fuel oil cracks raising heavy crude costs; Jio-bp operated\nnearly 2,000 outlets with 3.6% petrol and 5.84% diesel market share. In Q2 FY26,\nO2C EBITDA grew 20.9% YoY as throughput was maximized to 20.8 MMT, though\nsurging Middle East OSP differentials for heavy feedstocks partially offset\ncrack gains; Jio-bp expanded to 2,057 outlets with 3.6% petrol and 6.2% diesel\nshare. In Q3 FY26, O2C EBITDA reached ₹16,507 crore (+15% YoY) on 20.6 MMT\nthroughput (crude plus petchem feedstocks), with strong 60–100% higher fuel\ncracks partially dragged down by higher Middle East OSPs, elevated tanker\nfreight rates from vessel sanctions, and weak petrochemical deltas; Jio-bp\nreached 2,125 outlets with 3.82% petrol and 5.9% diesel market share.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY26_Q1_004",
+          "grade": 2,
+          "quote": "we had a planned M&I shutdown of one of the crude units and one diesel\nhydrotreater unit.",
+          "reason": "Provides Q1 FY26 O2C EBITDA (₹14,511\ncrore), 19.1 MMT throughput, headwinds, and Jio-bp outlet/market share metrics."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_002",
+          "grade": 2,
+          "quote": "Energy business\nthat is something that everybody has been tracking good numbers there, 21%\nhigher",
+          "reason": "Summarizes Q2 FY26 O2C EBITDA growth of ~21%."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_007",
+          "grade": 2,
+          "quote": "On the O2C financial\nperformance, we can see that the revenue is up about 3.2%, EBITDA is up 20.9%",
+          "reason": "Provides Q2 FY26 O2C EBITDA growth (+20.9%), 20.8 MMT throughput, OSP\nheadwinds, and Jio-bp metrics (2,057 outlets; 3.6%/6.2% share)."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_060",
+          "grade": 2,
+          "quote": "the differentials have\nrisen significantly for, particularly the heavy feedstock. So that is offset.",
+          "reason": "Confirms in Q2 Q&A that heavy feedstock OSP differentials offset\nthroughput gains."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_002",
+          "grade": 2,
+          "quote": "On the energy business side, strong growth, 15%",
+          "reason": "Summarizes Q3 FY26\nO2C EBITDA growth of 15%."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_007",
+          "grade": 2,
+          "quote": "when we talk about the earnings, we are talking of EBITDA of 16,507\nversus the previous year when it was 14,400, 15% growth",
+          "reason": "Provides Q3\nFY26 O2C EBITDA (₹16,507 crore), 20.6 MMT throughput, OSP/freight/petchem drags,\nand Jio-bp metrics (2,125 outlets; 3.82%/5.9% share)."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "quote": "This is the throughput I talked\nto you about, highest ever at 80.5.",
+          "reason": "Reports FY25 full-year\nthroughput and Q4 FY25 Jio-bp metrics (1,916 outlets) rather than Q1–Q3 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_002",
+          "quote": "O2C 11%, all these three we\nhad a gain on the rising from sale of Asian Paints.",
+          "reason": "High-level CFO\nsummary without throughput, cost headwinds, or Jio-bp outlet/market share\ndetails."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_008",
+          "quote": "polyethylene,\npolypropylene, PVC both, all three deltas were up by 6%, 8% and 5%",
+          "reason": "Covers Q2 FY26 petrochemical polymer deltas rather than O2C EBITDA, refinery\nthroughput, or Jio-bp metrics."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q10",
+      "query": "What\npetrochemical cracker feedstock mix did Reliance Industries report in Q2 FY26\nand Q3 FY26, and how did US-China tariff tensions and Suez Canal disruptions\naffect its ethane sourcing and cracker operating rates across Q1 FY26 and Q2\nFY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "In Q2 FY26, management disclosed\nthat its petrochemical cracker feedstock mix was roughly 50% off-gases\n(ROGC), 25% ethane, and 25% naphtha, and in Q3 FY26 reiterated that about\nthree-fourths (75%) of its capacity is gas-based (ROGC and ethane combined) and\none-fourth (25%) is naphtha-based. Despite global cracker operating rates\nlanguishing around 78.3% in Q1 FY26 and 79.5% in Q2 FY26, Reliance ran all its\ncrackers at 100% utilization. During Q1 FY26, when the US-China tariff conflict\npeaked and the US barred ethane shipments to China, Reliance leveraged its\nspecialized VLEC supply chain—being uniquely able to handle those vessels—to\ndivert cheap US ethane into its system. In Q2 FY26, Suez Canal disruptions\nforced ethane shipments to reroute via the Cape of Good Hope, causing a slight\nsupply-chain impact, though Reliance still secured extra opportunistic ethane\nvolumes.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "reliance_FY26_Q1_005",
+          "grade": 2,
+          "quote": "when the tariff war was at its peak and the US disallowed\nmovement of ethane to China, we used that opportunity",
+          "reason": "Reports 100%\ncracker utilization (vs 78.3% global) and sourcing diverted US ethane vessels\nduring the US-China tariff conflict."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_007",
+          "grade": 2,
+          "quote": "we also have ethane as a feedstock, where we could procure\na little more quantity than normal",
+          "reason": "Notes extra ethane procurement\nboosting Q2 FY26 profitability."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_008",
+          "grade": 2,
+          "quote": "Reliance Cracker operating rates were full 100% thanks to\nthey being supported by one, domestic demand, two, a mix of feedstocks",
+          "reason": "Reports 100% Reliance cracker utilization vs 79.5% global rate in Q2\nFY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_079",
+          "grade": 2,
+          "quote": "Broadly\nspeaking approximately 25% is naphtha approximately and 25% is ethane and 50% is\noff-gases.",
+          "reason": "Gives the Q2 FY26 feedstock breakdown and notes Suez\nCanal rerouting via the Cape of Good Hope."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_080",
+          "grade": 2,
+          "quote": "This quarter there were some\npractical opportunities for getting ethane, which enabled us to get the benefit\nof these economics.",
+          "reason": "Confirms opportunistic ethane procurement in Q2\nFY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_007",
+          "grade": 2,
+          "quote": "And our\nportfolio today, roughly three-fourth of our portfolio is based on these green\nbars",
+          "reason": "Notes in Q3 FY26 that roughly three-fourths of portfolio is US\nethane/gas-based."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_042",
+          "grade": 2,
+          "quote": "I talked about it, about three-fourth of our capacity is gas based, which is\nROGC and ethane combined put together",
+          "reason": "Confirms Q3 FY26 split of\n~75% gas-based (ROGC + ethane) and ~25% naphtha-based."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_078",
+          "grade": 1,
+          "quote": "if you can just give a broad sense\nbetween ROGC, Naphtha cracker and ethane, are we doing right now?",
+          "reason": "Analyst question asking for the Q2 FY26 cracker feedstock split."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_041",
+          "grade": 1,
+          "quote": "is it possible to sort\nof look at how that proportion has changed between the three",
+          "reason": "Analyst question asking about the Q3 FY26 feedstock proportion."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "quote": "We have\nalready ordered three new ships with the shipyards and they are likely to start\ngetting delivered sometime in 2026 second half.",
+          "reason": "Discusses future\nethane vessel deliveries for vinyls expansion in Q4 FY25 rather than Q1–Q3 FY26\nmix or disruptions."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_004",
+          "quote": "we\nmanaged to get advantageous feedstock for the secondary units.",
+          "reason": "Refers to refining secondary units during a crude unit shutdown rather than\npetrochemical cracker feedstock."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_060",
+          "quote": "the differentials have risen significantly for, particularly the heavy\nfeedstock.",
+          "reason": "Refers to heavy crude oil OSP differentials in refining\nrather than cracker ethane/naphtha mix."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q11",
+      "query": "What was the exact revenue contribution of enterprise services and the\nexact split between internal group entities and third-party customers within Jio\nPlatforms' non-connectivity business across Q4 FY25, Q1 FY26, and Q3 FY26?",
+      "query_type": "unanswerable",
+      "difficulty": "hard",
+      "companies": [
+        "Reliance\nIndustries"
+      ],
+      "reference_answer": "The transcripts do not disclose the exact\nrevenue contribution of enterprise services or the exact\ninternal-versus-third-party revenue split within Jio Platforms' non-connectivity\ndigital services business. In Q4 FY25, an analyst asked for the internal versus\nexternal split of the roughly $2 billion non-Jio Infocomm revenue, and\nmanagement listed growing services like Cloud and IoT without providing the\nsplit. In Q1 FY26, management explicitly declined to share the internal versus\nthird-party split of the roughly ₹4,000 crore quarterly non-connectivity revenue\n(stating only that internal revenue was largely flat while most new revenue came\nfrom outside). In Q3 FY26, management again stated that it does not yet disclose\nthe enterprise services revenue split.",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY25_Q4_007",
+          "quote": "within that\npiece of the business, the $2 billion, how much of that now would be, let us say\nexternal customers versus internal group parties?",
+          "reason": "Analyst asks for\nthe internal vs external split in Q4 FY25, which management does not provide."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q1_053",
+          "quote": "So, I will not give you the\nsplit up, when we started bulk of that was internal and then internal kind of\nhas stayed flat",
+          "reason": "Management explicitly declines to disclose the\ninternal vs third-party split in Q1 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_036",
+          "quote": "To your third question around enterprises, we\ndo not give that split as you know you will have to wait for some more time",
+          "reason": "Management explicitly states in Q3 FY26 that it does not disclose the\nenterprise services revenue split."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q12",
+      "query": "What were the exact quarterly revenue, gross merchandise value (GMV), and cash\nburn (or EBITDA loss) of Reliance Retail's JioMart quick commerce business\nacross Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "unanswerable",
+      "difficulty": "medium",
+      "companies": [
+        "Reliance Industries"
+      ],
+      "reference_answer": "The transcripts do not disclose the exact quarterly\nrevenue, GMV, or cash burn / EBITDA loss of Reliance Retail's JioMart quick\ncommerce business for Q1 FY26, Q2 FY26, or Q3 FY26. Across those calls,\nmanagement shared operational metrics (such as pin-code reach, dark store\ncounts, and daily order growth/1.6 million exit orders), declined in Q2 FY26 to\nprovide a digital commerce B2B/B2C revenue breakup beyond noting a few\npercentage points increase from ~18%, and in Q3 FY26 declined to quantify quick\ncommerce cash burn, stating only that it is positive at the contribution margin\nlevel.",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "reliance_FY26_Q1_025",
+          "quote": "order volumes are high and dark stores are a\npositive contribution margin from day one.",
+          "reason": "Mentions positive\ncontribution margin at dark stores without disclosing revenue, GMV, or cash burn\nfigures."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q2_035",
+          "quote": "See we do not give\nthe breakup between that but overall, with the growth in quick commerce",
+          "reason": "Explicitly declines to provide the digital commerce revenue breakup\nin Q2 FY26."
+        },
+        {
+          "chunk_id": "reliance_FY26_Q3_015",
+          "quote": "The only thing I\nwould say is on a contribution margin level, we are positive.",
+          "reason": "Declines to quantify quick commerce cash burn in Q3 FY26, stating only positive\ncontribution margin."
+        }
+      ]
+    }
+  ]
+}

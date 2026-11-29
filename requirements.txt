@@ -1,0 +1,12 @@
+flask>=3.0
+langgraph
+langchain-core
+langchain-groq
+voyageai
+numpy
+python-dotenv
+pymupdf
+groq
+pydantic
+typesafe_sdk
+google-genai

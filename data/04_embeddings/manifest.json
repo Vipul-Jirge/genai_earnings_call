@@ -1,0 +1,100 @@
+{
+  "files": {
+    "hdfc/fy26_q3.npz": {
+      "source": "data/03_chunks/hdfc/fy26_q3.json",
+      "company": "hdfc",
+      "financial_year": 2026,
+      "quarter": 3,
+      "n_chunks": 90,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "hdfc/fy25_q4.npz": {
+      "source": "data/03_chunks/hdfc/fy25_q4.json",
+      "company": "hdfc",
+      "financial_year": 2025,
+      "quarter": 4,
+      "n_chunks": 90,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "intellect/fy26_q3.npz": {
+      "source": "data/03_chunks/intellect/fy26_q3.json",
+      "company": "intellect",
+      "financial_year": 2026,
+      "quarter": 3,
+      "n_chunks": 145,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "intellect/fy25_q4.npz": {
+      "source": "data/03_chunks/intellect/fy25_q4.json",
+      "company": "intellect",
+      "financial_year": 2025,
+      "quarter": 4,
+      "n_chunks": 138,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "reliance/fy26_q3.npz": {
+      "source": "data/03_chunks/reliance/fy26_q3.json",
+      "company": "reliance",
+      "financial_year": 2026,
+      "quarter": 3,
+      "n_chunks": 102,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "reliance/fy25_q4.npz": {
+      "source": "data/03_chunks/reliance/fy25_q4.json",
+      "company": "reliance",
+      "financial_year": 2025,
+      "quarter": 4,
+      "n_chunks": 23,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "tcs/fy26_q3.npz": {
+      "source": "data/03_chunks/tcs/fy26_q3.json",
+      "company": "tcs",
+      "financial_year": 2026,
+      "quarter": 3,
+      "n_chunks": 67,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    },
+    "tcs/fy25_q4.npz": {
+      "source": "data/03_chunks/tcs/fy25_q4.json",
+      "company": "tcs",
+      "financial_year": 2025,
+      "quarter": 4,
+      "n_chunks": 84,
+      "sections": [
+        "intro",
+        "prep",
+        "qa"
+      ]
+    }
+  }
+}

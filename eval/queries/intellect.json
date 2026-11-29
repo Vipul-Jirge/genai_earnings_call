@@ -1,0 +1,975 @@
+{
+  "run_mode": "cross_document",
+  "queries": [
+    {
+      "query_id": "cross_q01",
+      "query": "How did Intellect Design Arena's quarterly total revenue, EBITDA, and EBITDA\nmargin evolve across Q4 FY25, Q1 FY26, Q2 FY26, and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Intellect Design\nArena"
+      ],
+      "reference_answer": "Intellect Design Arena reported quarterly revenue\nof Rs. 749 crore and EBITDA of Rs. 227 crore (30% margin) in Q4 FY25. In Q1\nFY26, total income was Rs. 734 crore with EBITDA of Rs. 176 crore. In Q2 FY26,\nrevenue rose to Rs. 789 crore and EBITDA reached Rs. 184 crore (with management\nnoting EBITDA margin would have been 3% to 3.25% higher and close to 25% without\nPurple Fabric investments). In Q3 FY26, total income was Rs. 753 crore while\nEBITDA declined to Rs. 122 crore, representing a 16% margin.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_003",
+          "grade": 2,
+          "quote": "We delivered a healthy EBITDA of Rs.227 Crores for the quarter, representing an\nEBITDA margin of 30%.",
+          "reason": "Provides Q4 FY25 quarterly revenue (Rs. 749\ncrore), EBITDA (Rs. 227 crore), and EBITDA margin (30%)."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_086",
+          "grade": 2,
+          "quote": "This quarter our margin\nwas 30%.",
+          "reason": "Reiterates the 30% EBITDA margin achieved in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_003",
+          "grade": 2,
+          "quote": "In Q1, we delivered\na total income of ₹734 Cr, representing a growth of 18% year-on-year. EBITDA\nstood at ₹ 176 Cr",
+          "reason": "Provides Q1 FY26 total income (Rs. 734 crore) and\nEBITDA (Rs. 176 crore)."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_003",
+          "grade": 2,
+          "quote": "In Q2, Intellect delivered revenue of 789 crore, registering a\nyear-on-year growth of 34 percent.",
+          "reason": "Provides Q2 FY26 revenue\n(Rs. 789 crore) and EBITDA (Rs. 184 crore)."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_004",
+          "grade": 2,
+          "quote": "Our EBITDA margin would have been\nbetter by 3 to 3.25 percent otherwise.",
+          "reason": "Explains Q2 FY26 EBITDA\nmargin positioning relative to 25% after accounting for Purple Fabric spend."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_134",
+          "grade": 2,
+          "quote": "So, the numbers are\ntouching close to 800 Cr, 789 Cr is a quarterly number.",
+          "reason": "Reiterates\nQ2 FY26 quarterly revenue of Rs. 789 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_002",
+          "grade": 2,
+          "quote": "On profitability, EBITDA for Q3\nwas ₹122 Crs. translating to a margin of 16%.",
+          "reason": "Provides Q3 FY26\ntotal income (Rs. 753 crore), EBITDA (Rs. 122 crore), and margin (16%)."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q3_032",
+          "quote": "and if you\nlook at our LTM EBITDA, it has fetched us about 23.8%.",
+          "reason": "Reports\ntrailing 12-month EBITDA margin rather than the quarterly figures."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_004",
+          "quote": "Our EBITDA margins are projected\nto be between 22% and 25%",
+          "reason": "States forward-looking full-year EBITDA\nmargin guidance rather than reported quarterly actuals."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_017",
+          "quote": "In the first quarter, the number range\nfrom 550 Cr to 750 Cr in the same year is a completely normal business",
+          "reason": "Describes historical intra-year quarterly revenue range rather than\nQ4 FY25–Q3 FY26 performance."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q02",
+      "query": "How\ndid Intellect Design Arena revise its FY26 investment budget for Purple Fabric\nafter Q4 FY25, and how much of that spend was incurred across Q1, Q2, and Q3 of\nFY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "In Q4 FY25, Intellect Design\nArena initially indicated an investment of Rs. 100 crore in its AI business\nmodel. In Q1 FY26, management raised the full-year FY26 Purple Fabric investment\nplan from Rs. 100 crore to Rs. 130 crore (all expensed through the P&L), noting\nRs. 10 crore had been spent in Q1 with an extra Rs. 20–30 crore planned over the\nremaining three quarters. In Q2 FY26, Rs. 25 crore of Purple Fabric investment\nwas accounted for (an incremental Rs. 15 crore over Q1). In Q3 FY26, the company\nmade a further incremental investment of Rs. 10–15 crore, predominantly in SG&A\nwith some in product development.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_019",
+          "grade": 2,
+          "quote": "We have mentioned that we are\ninvesting ₹100 Cr in the AI business model, which will lead to some incremental\ncosts.",
+          "reason": "Establishes the initial Rs. 100 crore AI investment budget\nstated in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_004",
+          "grade": 2,
+          "quote": "incrementally increasing our total investment from ₹ 100 Cr to ₹ 130\nCr over the entire year.",
+          "reason": "Details the upward revision to Rs. 130\ncrore for FY26 and notes Rs. 10 crore was already invested in Q1."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_014",
+          "grade": 2,
+          "quote": "Regarding the ₹ 130\nCr incremental investment, we anticipate that AI should cumulatively generate\nclose to ₹ 200 Cr in revenue",
+          "reason": "Confirms the revised Rs. 130 crore\nPurple Fabric investment budget in Q1 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_077",
+          "grade": 2,
+          "quote": "All of it will be in the P&L. In\nthe market, we cannot capitalise on any of this investment.",
+          "reason": "Clarifies that the full Rs. 130 crore Purple Fabric investment flows through\nthe FY26 P&L."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_004",
+          "grade": 2,
+          "quote": "In these numbers you see, almost 25 crore is Purple Fabric investment already\ntaken into account.",
+          "reason": "Reports nearly Rs. 25 crore of Purple Fabric\ninvestment reflected in Q2 FY26 results."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_011",
+          "grade": 2,
+          "quote": "Only Q2. The first quarter was 10\ncrore, as mentioned in the last call. Fifteen crore incremental has gone in this\nquarter.",
+          "reason": "Breaks down Q1 (Rs. 10 crore) and Q2 (Rs. 15 crore\nincremental, Rs. 25 crore total) spend toward the Rs. 130 crore target."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_028",
+          "grade": 2,
+          "quote": "similarly this\nquarter also we have made similar investments between ₹10 to ₹15 Crs.",
+          "reason": "States Q3 FY26 incremental investment of Rs. 10–15 crore alongside\nQ2's Rs. 15 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_096",
+          "grade": 2,
+          "quote": "So, the investments mostly went into SG&A some bit of it also into\nproduct development.",
+          "reason": "Specifies how the Q3 incremental investment\nwas allocated across SG&A and product development."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_010",
+          "grade": 1,
+          "quote": "And the 25 crore investment you\nmentioned was that pertaining to H1 data or only Q2?",
+          "reason": "Analyst\nquestion clarifying the period for the Rs. 25 crore Purple Fabric spend."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_026",
+          "grade": 1,
+          "quote": "we had talked about\naround ₹40 to ₹45 Crs. in Q3 and another, I think the similar number in Q4",
+          "reason": "Analyst prompt eliciting the Q3 market investment disclosure."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_093",
+          "grade": 1,
+          "quote": "You mentioned that\nyou know this quarter that was an incremental investment of ₹15 Crs.",
+          "reason": "Analyst question prompting the breakdown of Q3 incremental investment."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY25_Q4_049",
+          "quote": "We are\ninvesting close to Rs. 40 Cr per annum to build the capacity, which the GeM team\nhas developed",
+          "reason": "Refers to annual investment in the Direct to\nCorporate (iGPX/iCPX/iAPX) business rather than Purple Fabric."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_085",
+          "quote": "It’s about 55 crore in the first quarter\nand 60 crore in the second quarter, so around 105 crore.",
+          "reason": "Reflects\ntotal company R&D and Capex spend across Q1 and Q2 rather than the Purple Fabric\noperating budget."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_051",
+          "quote": "Therefore, 20 million dollars will be my Capex investment, while Rs.160-170 Cr\nwill be my Capex investment on the product side",
+          "reason": "Discusses\ncapitalised product Capex rather than Purple Fabric P&L investments."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q03",
+      "query": "How did Intellect Design Arena's Annual\nRecurring Revenue (ARR) and quarterly License-Linked Revenue (LLR) trend from Q4\nFY25 through Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "easy",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "Intellect Design\nArena's ARR expanded steadily from Rs. 870 crore (Q4 FY25 run rate) to Rs. 1,041\ncrore in Q1 FY26, crossed Rs. 1,080 crore in Q2 FY26, and reached Rs. 1,118\ncrore (LTM) in Q3 FY26. Quarterly License-Linked Revenue (LLR) was Rs. 392 crore\nin Q4 FY25, Rs. 389 crore in Q1 FY26, Rs. 423 crore in Q2 FY26, and Rs. 391\ncrore in Q3 FY26 (with LTM LLR reaching Rs. 1,595 crore in Q3 FY26).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_003",
+          "grade": 2,
+          "quote": "Our annual recurring revenue based on Q4 run rate stood at Rs.870 Crores,\ngiving us a strong base",
+          "reason": "Provides Q4 FY25 LLR (Rs. 392 crore) and\nARR run rate (Rs. 870 crore)."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_003",
+          "grade": 2,
+          "quote": "Our license-linked revenues (LLR), comprising license\nplatform and AMC revenue stood at ₹ 389 Cr for the quarter.",
+          "reason": "Provides Q1 FY26 LLR (Rs. 389 crore) and ARR (Rs. 1,041 crore)."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_003",
+          "grade": 2,
+          "quote": "Our licence-linked\nrevenue, which includes licence fees, platform, subscription, and annual\nmaintenance, stood at 423 crore in Q2, up by 69 percent year-on-year.",
+          "reason": "Provides Q2 FY26 LLR (Rs. 423 crore) and notes ARR crossed Rs. 1,080\ncrore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_002",
+          "grade": 2,
+          "quote": "License-linked revenue, which is the platform plus license plus AMC for the\nquarter stood at ₹391 Crs. growing 34% year-on-year.",
+          "reason": "Provides Q3\nFY26 quarterly LLR (Rs. 391 crore) as well as LTM ARR (Rs. 1,118 crore) and LTM\nLLR (Rs. 1,595 crore)."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY25_Q4_029",
+          "quote": "From the previous quarter to now, our ARR has\nincreased by approximately Rs. 175 Cr.",
+          "reason": "Mentions sequential ARR\nchange prior to Q4 FY25 without providing the Q4 FY25–Q3 FY26 levels."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_049",
+          "quote": "Ideally, our target is to make\nit 60% in the next 2-3 years.",
+          "reason": "States the multi-year target share\nfor LLR rather than reported quarterly LLR and ARR figures."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_026",
+          "quote": "So, we saw license revenue come down, you\nknow, ₹100 Crs. after almost six-seven quarters.",
+          "reason": "Refers to\nstandalone license revenue lumpiness rather than total LLR and ARR."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q04",
+      "query": "How did management's expected timeline for\nIntellect Design Arena crossing Rs. 800 crore in quarterly revenue change\nbetween Q4 FY25 and Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "In Q4\nFY25 (May 2025), Arun Jain targeted crossing Rs. 800 crore in quarterly revenue\nwithin the next four quarters. In Q1 FY26 (July 2025), he projected reaching\nRs. 800 crore within the next two to three quarters. By Q3 FY26 (January 2026),\nManish Maakan noted that after staying above Rs. 700 crore for the first three\nquarters of FY26, crossing Rs. 800 crore was one to two quarters\naway—specifically targeting between Q4 FY26 and Q1 FY27—before stabilizing there\nfor a few quarters and moving toward Rs. 900 crore.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_057",
+          "grade": 2,
+          "quote": "But obviously our\ntarget now is to move to 800. So, in the next four quarters, we should be\ncrossing 800.",
+          "reason": "Gives the Q4 FY25 timeline of crossing Rs. 800 crore\nwithin the next four quarters."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_126",
+          "grade": 2,
+          "quote": "We have now reached ₹ 700 Cr. We expect to reach ₹ 800 Cr\nin the next two (2) to three (3) quarters.",
+          "reason": "Updates the expected\ntimeline in Q1 FY26 to two to three quarters."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_023",
+          "grade": 2,
+          "quote": "Now is about in between Q4 and\nQ1. How do we go above ₹800 Crs. revenue?",
+          "reason": "Shifts the target window\nin Q3 FY26 to between Q4 FY26 and Q1 FY27."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_027",
+          "grade": 2,
+          "quote": "I'm already saying that we\ntargeting in the next two quarters to cross the ₹800 Crs. mark.",
+          "reason": "Reiterates the next two quarters target in Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_041",
+          "grade": 2,
+          "quote": "how quickly with next quarter or\nthe following quarter how do I cross ₹800 Crs. revenue",
+          "reason": "Confirms\naiming to cross Rs. 800 crore in the next quarter or the following quarter."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_062",
+          "grade": 2,
+          "quote": "We very simply get\nto ₹800 Crs. Then we'll stay there a few quarters and then get to ₹900 Crs.",
+          "reason": "Explains the post-800 crore step-up plan toward Rs. 900 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_102",
+          "grade": 2,
+          "quote": "I'm looking at\ncrossing ₹800 Crs. and it’s one or two quarters away.",
+          "reason": "Reconfirms\ncrossing Rs. 800 crore is one or two quarters away as of Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_125",
+          "grade": 1,
+          "quote": "what kind of win\nrates and sales cycles are you modelling to reach this ₹ 800 Cr quarterly\nrevenue run rate?",
+          "reason": "Analyst question prompting the Q1 FY26 Rs. 800\ncrore timeline response."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY25_Q4_017",
+          "quote": "I mentioned to you in the first quarter of\nlast year that we are targeting Rs.700 Cr to be the next milestone",
+          "reason": "Discusses the prior Rs. 700 crore milestone rather than the Rs. 800 crore\ntarget."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_134",
+          "quote": "So, the numbers are\ntouching close to 800 Cr, 789 Cr is a quarterly number.",
+          "reason": "References\nQ2 FY26 actual revenue of Rs. 789 crore rather than timeline guidance."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_135",
+          "quote": "as we stabilize at ₹800 Crs. when\nwe say ₹900 Crs. or ₹1,000 Crs. we will have to add more",
+          "reason": "Discusses\nSG&A investment cycles at higher revenue levels rather than the Rs. 800 crore\ntimeline."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q05",
+      "query": "How did the Central1\n(Forge) acquisition impact Intellect Design Arena's Canadian customer footprint,\nplatform migrations, and profitability from Q4 FY25 through Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Intellect\nDesign Arena"
+      ],
+      "reference_answer": "Starting operations on March 1, 2025, the\nCentral1 Forge acquisition brought roughly 170–171 Canadian banking/credit union\ncustomers (one-third of the Canadian market) and 140 employees, adding Rs. 16\ncrore of cost in Q4 FY25 (Rs. 50 crore quarterly run rate) while earning a high\nsingle-digit profit in its first month. In Q1 FY26, Central1 drove platform\nrevenue growth under 'One Intellect' operations and performed better than\nexpected, though its lower profitability caused a slight percentage margin dip.\nBy Q2 FY26, Intellect had signed 35 credit unions to migrate from Forge to\neMACH.ai DEP and continued generating low single-digit margins (outperforming\ninitial margin-dilutive expectations). In Q3 FY26, management confirmed the\nbusiness was fully transitioned—only paying Central1 for underlying cloud\ninfrastructure—maintained single-digit profit margins, and began winning loan\nlending cross-sells alongside DEP.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_017",
+          "grade": 2,
+          "quote": "due to the Central1 acquisition,\nwe have an additional Rs.16 Cr added to that cost.",
+          "reason": "Notes Rs. 16\ncrore of cost added in Q4 FY25 from Central1."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_019",
+          "grade": 2,
+          "quote": "However, our core business has\nstabilised at ₹500 Cr, with an additional ₹50 Cr for Central1",
+          "reason": "Provides the Rs. 50 crore quarterly cost run-rate addition from Central1."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_025",
+          "grade": 2,
+          "quote": "Even though we\nstarted operating Central1 on the 1st of March, we only had one month of\nrevenue, and it was profitable.",
+          "reason": "Details the 171 Canadian banking\ncustomers, March 1 start date, and high single-digit profit in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_003",
+          "grade": 2,
+          "quote": "and will lead the\ntransition of Canadian Credit Unions to our Digital Engagement Platform.",
+          "reason": "Notes leadership appointment of Dave Thomas to transition Canadian\ncredit unions to DEP."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_021",
+          "grade": 2,
+          "quote": "Yes, a portion of that increase came from Central1, so this revenue\nhas gone up because of Central 1.",
+          "reason": "Attributes part of Q1 FY26\nplatform revenue growth to Central1."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_092",
+          "grade": 2,
+          "quote": "The acquisition is profitable, but not as profitable as\nother businesses, so there may be a dip in percentage margin.",
+          "reason": "Explains Q1 FY26 profitability and slight percentage margin drag from\nCentral1."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_093",
+          "grade": 2,
+          "quote": "Along\nwith this, we gained approximately 170 new customers, and 140 people joined us.\nOur first-quarter results are better than expected.",
+          "reason": "Details ~170\ncustomers, 150 credit unions, 140 employees, and better-than-expected Q1 FY26\nperformance."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_096",
+          "grade": 2,
+          "quote": "We\nhave made significant progress over the last quarter, Rohit. Yes, it's now One\nIntellect operations.",
+          "reason": "Confirms full operational integration into\nOne Intellect in Q1 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_027",
+          "grade": 2,
+          "quote": "we have been able to sign up 35 credit unions to move from the\nerstwhile Forge platform to the new eMACH.ai DEP platform.",
+          "reason": "Reports 35 credit unions signed up in Q2 FY26 to migrate from Forge to eMACH.ai\nDEP."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_029",
+          "grade": 2,
+          "quote": "there is\nan opportunity of about 170 credit unions for the DEP platform.",
+          "reason": "Describes the 170 credit union addressable base and lending/core banking\ncross-sell potential."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_030",
+          "grade": 2,
+          "quote": "We initially said it would be margin-dilutive, but we have made some\nmargins in Q1 and Q2, so we expect that to continue",
+          "reason": "Notes positive\nmargins achieved in Q1 and Q2 despite initial margin-dilution expectations."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_033",
+          "grade": 2,
+          "quote": "Yes, as of now,\nthat’s correct.",
+          "reason": "Confirms low single-digit margins for the Central1\nbusiness in Q2 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_035",
+          "grade": 2,
+          "quote": "in Canada we are also seeing significant growth in credit union space\nboth in our digital engagement platform",
+          "reason": "Highlights Q3 FY26\ncross-sell wins in loan lending platforms alongside DEP in Canadian credit\nunions."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_075",
+          "grade": 2,
+          "quote": "We are\nalready making profit on CentralOne, the single digit profit that we are\nmaking.",
+          "reason": "Reaffirms single-digit profit margins on Central1 in Q3\nFY26 vs initial margin-neutral expectation."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_080",
+          "grade": 2,
+          "quote": "what we did was we acquired Forge\nbusiness from CentralOne which is the digital business from them.",
+          "reason": "Explains in Q3 FY26 that the Forge business is completely transitioned, with\nCentral1 paid only for cloud infrastructure support."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_031",
+          "grade": 1,
+          "quote": "Is it fair to assume that this\nwill be low single-digit margins as of now?",
+          "reason": "Analyst question\nframing the low single-digit margin confirmation in Q2 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_074",
+          "grade": 1,
+          "quote": "how long is this transition\nperiod and what are the losses we are bearing in the business that we've taken\noff from CentralOne",
+          "reason": "Analyst question prompting the Q3 FY26\nprofitability and transition update."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q1_033",
+          "quote": "There's been a significant increase in CAD,\nwhich is why you are seeing a consequential impact in the UK and US figures.",
+          "reason": "Addresses currency-mix shift toward CAD rather than customer\nmigrations or profit margins."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_099",
+          "quote": "India is a home market, the UK is a home market, and Canada is now\nbecoming that home market.",
+          "reason": "States strategic $100M home-market\nambition for Canada rather than Central1 integration or margin specifics."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_088",
+          "quote": "The Canadian deal is very large.\nI'm not giving numbers, this is only phase one.",
+          "reason": "Refers to a\nseparate Tier-1 Canadian multinational bank US expansion win rather than\nCentral1/Forge."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q06",
+      "query": "What full-year FY26\nrevenue target did Intellect Design Arena set for Purple Fabric, and how did\nmanagement respond in Q2 FY26 and Q3 FY26 when asked for interim Purple Fabric\nrevenue figures?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "In Q1 FY26,\nIntellect Design Arena projected that Purple Fabric (covering all AI revenue)\nwould cumulatively generate close to Rs. 200 crore in revenue for full-year\nFY26. Management reiterated being on track for Rs. 200 crore in both Q2 FY26 and\nQ3 FY26. However, when asked for H1 FY26 Purple Fabric revenue in Q2, Arun Jain\nstated the company never discloses product-level data; when asked for 9M FY26\nrevenue and an implied Rs. 19 crore estimate in Q3, Manish Maakan did not share\nan interim number, noting Purple Fabric is embedded across wealth, insurance,\nand other businesses.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY26_Q1_014",
+          "grade": 2,
+          "quote": "we anticipate that AI should\ncumulatively generate close to ₹ 200 Cr in revenue by the end of this year.",
+          "reason": "Sets the Rs. 200 crore full-year FY26 AI revenue expectation."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_155",
+          "grade": 2,
+          "quote": "No, it's for the\nwhole year. Everything is Purple Fabric; every AI is Purple Fabric.",
+          "reason": "Clarifies the Rs. 200 crore target is for full-year FY26 and pertains entirely\nto Purple Fabric."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_015",
+          "grade": 2,
+          "quote": "We mentioned 200 crore in Purple Fabric last quarter will come this\nyear, and we are on track for that.",
+          "reason": "Reiterates in Q2 FY26 that\nPurple Fabric is on track for Rs. 200 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_046",
+          "grade": 2,
+          "quote": "We don’t declare product-wise\nnumbers as a strategy. We never disclose product-level data.",
+          "reason": "States\nmanagement's policy of not disclosing H1/product-level Purple Fabric revenue."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_009",
+          "grade": 2,
+          "quote": "we are on track\nfor what we are forecasting for the 200 Crs. number.",
+          "reason": "Responds to\nthe 9M revenue question in Q3 FY26 by reiterating confidence in the Rs. 200\ncrore annual forecast without giving a 9M figure."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_064",
+          "grade": 2,
+          "quote": "I think we had said upfront that\nwe're going to drive towards the ₹200 Crs. revenue on this.",
+          "reason": "Reaffirms the Rs. 200 crore Purple Fabric revenue target in Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_070",
+          "grade": 2,
+          "quote": "when we look at\nsegmented Purple Fabric, that's where we are saying we are good for ₹200 Crs.",
+          "reason": "Addresses the Rs. 19 crore estimate by explaining Purple Fabric is\nembedded across businesses and remains on track for Rs. 200 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_154",
+          "grade": 1,
+          "quote": "Like you said, the\nAI-based revenue by the end of this year will be around ₹ 200 Cr.",
+          "reason": "Analyst question prompting confirmation that Rs. 200 crore is full-year Purple\nFabric revenue."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_043",
+          "grade": 1,
+          "quote": "What would the revenue contribution from Purple Fabric be for H1?",
+          "reason": "Analyst question asking for H1 FY26 Purple Fabric revenue."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_045",
+          "grade": 1,
+          "quote": "For H1, what would be the number\nfor the first half?",
+          "reason": "Follow-up clarifying the H1 revenue request\nthat prompted the non-disclosure response."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_008",
+          "grade": 1,
+          "quote": "What would be the Purple Fabric\nrevenue for nine months? Because for full year, we were looking at 200 Crs.",
+          "reason": "Analyst question requesting 9M FY26 Purple Fabric revenue."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_069",
+          "grade": 1,
+          "quote": "Am I correct in\nunderstanding that Purple Fabric in the last 12 months has contributed only ₹19\nCrs.",
+          "reason": "Analyst calculation prompting explanation of embedded Purple\nFabric revenue."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY25_Q4_036",
+          "quote": "This entire Rs.200 crores deal over the three-year period will double\nthe revenue in the Alpha 1, Alpha 2, and Alpha 3 cycles.",
+          "reason": "Refers to\na specific three-year Rs. 200 crore London brokerage deal rather than FY26\nPurple Fabric revenue guidance."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_088",
+          "quote": "We have created a complete pipeline, market, and strategy around\nRs.1,000 Cr business.",
+          "reason": "Refers to the three-year Rs. 1,000 crore\ntarget for Purple Fabric rather than FY26 revenue."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_004",
+          "quote": "In just sixty (60) days, our annual pipeline\nfor Purple Fabric has reached nearly ₹ 800 Cr.",
+          "reason": "States annual\npipeline built within 60 days rather than FY26 revenue guidance or interim\ndisclosures."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q07",
+      "query": "How did Purple\nFabric's penetration in Intellect Design Arena's deal funnel and its System\nIntegrator and partner ecosystem expand from Q4 FY25 through Q3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Intellect\nDesign Arena"
+      ],
+      "reference_answer": "In Q4 FY25, Purple Fabric represented 10%\nto 15% of Intellect Design Arena's deal funnel, with an initial partnership\nnetwork operating in Europe. By Q2 FY26, nearly 70% of the Rs. 12,000 crore\npipeline had Purple Fabric integrated into it (in addition to a separate\npartnership pipeline). On the partner front, Intellect engaged more than 5 SI\npartners in Q1 FY26, expanded to 10–12 IT service companies completing bootcamps\nin Q2 FY26 (targeting 100 global IT services partners), and in Q3 FY26 signed\none large global system integrator along with 14 value discovery partners\n(mid-sized tech firms of 300–400 employees entrenched in banks).",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_080",
+          "grade": 2,
+          "quote": "As of now, the funnel has a 10 to 15% component from Purple Fabric.",
+          "reason": "Establishes Purple Fabric's 10%–15% share of the deal funnel in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_094",
+          "grade": 2,
+          "quote": "Partnership network\nis already there. Some of the partnership is working right now.",
+          "reason": "Notes initial Purple Fabric partner activity in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_124",
+          "grade": 2,
+          "quote": "we have engaged more than five SI\npartners working on it right now, and this number is increasing.",
+          "reason": "Reports over five SI partners engaged on Purple Fabric in Q1 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_040",
+          "grade": 2,
+          "quote": "Almost 10 to 12 IT\nservice companies have gone through the bootcamp and are working with Purple\nFabric.",
+          "reason": "Shows expansion to 10–12 IT services partners in Q2 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_072",
+          "grade": 2,
+          "quote": "almost 70\npercent of the pipeline has Purple Fabric integrated into it.",
+          "reason": "Reports Purple Fabric's funnel integration jumping to ~70% in Q2 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_092",
+          "grade": 2,
+          "quote": "We are looking for at\nleast 100 partners to be there across the globe as IT services partners.",
+          "reason": "States the global target of at least 100 IT services partners."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_002",
+          "grade": 2,
+          "quote": "During the\nquarter, 14 new value discovery partners joined the Purple Fabric ecosystem",
+          "reason": "Reports 14 new value discovery partners joining in Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_003",
+          "grade": 2,
+          "quote": "we have signed one\nlarge global system integrator for our AI proposition is taking out to the\nmarket as well as 14 value discovery partners",
+          "reason": "Highlights signing\none large global system integrator alongside 14 value discovery partners in Q3\nFY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_017",
+          "grade": 2,
+          "quote": "we have\nnow finally executing it with one of the largest global system integrators.",
+          "reason": "Elaborates on the global SI execution and 14 value discovery partners\nin Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_106",
+          "grade": 2,
+          "quote": "These are smaller techno mid-size technology companies, which we are helping to\ntake us forward.",
+          "reason": "Describes the profile of the 14 value discovery\npartners."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_108",
+          "grade": 2,
+          "quote": "There\nare people with 300, 400 people who really are entrenched in one or two\ndifferent banks.",
+          "reason": "Adds size and banking-relationship detail on the\nvalue discovery partners."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_079",
+          "grade": 1,
+          "quote": "On this funnel, can you say how many deals are for pure Purple\nFabric?",
+          "reason": "Analyst question prompting the Q4 FY25 funnel share\ndisclosure."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_123",
+          "grade": 1,
+          "quote": "how\nmany SI partners are already selling this Purple Fabric platform as of Q1?",
+          "reason": "Analyst question prompting the Q1 FY26 SI partner count."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_071",
+          "grade": 1,
+          "quote": "What portion of the\ncurrent 12,000 crore funnel is linked to it?",
+          "reason": "Analyst question\nprompting the Q2 FY26 pipeline integration share."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_105",
+          "grade": 1,
+          "quote": "my second question is on the\nPress Release we did last week on adding 14 value discovery partners.",
+          "reason": "Analyst question prompting details on the 14 value discovery\npartners."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q1_003",
+          "quote": "These deals are part of a deep-growing funnel now valued at ₹ 11,300\nCr",
+          "reason": "Reports total funnel value in Q1 FY26 without specifying Purple\nFabric's share or SI partners."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_004",
+          "quote": "In just sixty (60) days, our annual pipeline for Purple Fabric has\nreached nearly ₹ 800 Cr.",
+          "reason": "States standalone Purple Fabric lead\npipeline rather than share of overall funnel or partner count."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_129",
+          "quote": "My question is about the SI contracts we\nsigned last year in Q2 and Q3 with companies like HCLTech and others.",
+          "reason": "Refers to earlier FY25 SI contracts rather than FY26 Purple Fabric\npartner expansion."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q08",
+      "query": "How did\nIntellect Design Arena's FY26 EBITDA margin guidance evolve across Q4 FY25\nthrough Q2 FY26, and what caused the Q3 FY26 margin compression alongside\nmanagement's full-year FY26 margin outlook?",
+      "query_type": "cross_document",
+      "difficulty": "hard",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "In Q4 FY25, management guided for a 24%–25% EBITDA margin\nfor FY26 (noting 23% on an annualised basis). In Q1 FY26, Arun Jain projected\na 22%–25% band (and 20%–25% despite the Rs. 130 crore Purple Fabric investment),\nand in Q2 FY26 reiterated staying within range of ~25%. In Q3 FY26, EBITDA\nmargin dropped to 16% (Rs. 122 crore) due to lower license revenue alongside\nplanned capacity building in sales and marketing (including global events,\npartner commissions, and Rs. 10–15 crore of incremental Purple Fabric spend) and\ndelivery execution ahead of anticipated deals. For full-year FY26, management\nstated they are driving toward 20%+ margins and remain hopeful of finishing near\nthe 23.8% LTM EBITDA margin.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_020",
+          "grade": 2,
+          "quote": "It should give us 25% annualised\nrun rate of EBITDA So, is that what is basically our objective to achieve?",
+          "reason": "States the 25% annualised EBITDA objective confirmed by Arun Jain in\nQ4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_058",
+          "grade": 2,
+          "quote": "And\ncan we assume a 24%-25% margin for next year?",
+          "reason": "States the 24%–25%\nFY26 margin assumption confirmed by management in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_086",
+          "grade": 2,
+          "quote": "So, if you look at the margin of\nthis quarter alone, 30% annualised is around 24%?",
+          "reason": "Provides\nmanagement's baseline margin discussion in Q4 FY25."
+        },
+        {
+          "chunk_id": "intellect_FY25_Q4_088",
+          "grade": 2,
+          "quote": "23% is annualised basis. So,\nobviously, this will grow year on year",
+          "reason": "Notes 23% annualised\nbaseline growing 2%–3% year-on-year."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_004",
+          "grade": 2,
+          "quote": "Our EBITDA margins are projected to be between 22%\nand 25%, though this band might fluctuate depending on license deals",
+          "reason": "Provides Q1 FY26 projected EBITDA margin band of 22%–25%."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_077",
+          "grade": 2,
+          "quote": "we will still manage margins to\nthe level we are targeting between 20% to 25% even in spite of these\ninvestments.",
+          "reason": "States 20%–25% target range in Q1 FY26 after absorbing\nthe Rs. 130 crore investment."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_004",
+          "grade": 2,
+          "quote": "which is the guidance we gave earlier that our margins\nwill be close to 25 percent.",
+          "reason": "Reiterates in Q2 FY26 that margins\nremain within range of the ~25% guidance."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_002",
+          "grade": 2,
+          "quote": "On profitability, EBITDA for Q3\nwas ₹122 Crs. translating to a margin of 16%.",
+          "reason": "Reports Q3 FY26\nEBITDA margin compression to 16%."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_027",
+          "grade": 2,
+          "quote": "we've also invested right now on our delivery execution\ncapability side",
+          "reason": "Explains Q3 cost increases from Purple Fabric,\ndistribution, and delivery execution capacity."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_028",
+          "grade": 2,
+          "quote": "this quarter also we have made\nsimilar investments between ₹10 to ₹15 Crs.",
+          "reason": "Quantifies the\nRs. 10–15 crore incremental investment in Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_032",
+          "grade": 2,
+          "quote": "and if you look at our LTM\nEBITDA, it has fetched us about 23.8%.",
+          "reason": "States management is hopeful\nfull-year FY26 will close near the 23.8% LTM EBITDA margin."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_049",
+          "grade": 2,
+          "quote": "Vasudha just now also confirmed\nthat we're driving towards 20% plus margin for the full year.",
+          "reason": "Reiterates driving toward a 20%+ full-year FY26 EBITDA margin."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_058",
+          "grade": 2,
+          "quote": "there has been\nsignificant investments in terms of capacity building.",
+          "reason": "Attributes\nhigher Q3 costs to sales, marketing, and delivery capacity building ahead of\ndeals."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_096",
+          "grade": 2,
+          "quote": "we also\nhad some global events this quarter which also contributed to the increase in\nSG&A cost.",
+          "reason": "Details SG&A drivers in Q3 including global events and\npartner commissions."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_026",
+          "grade": 1,
+          "quote": "so we saw license revenue come down, you know, ₹100 Crs. after almost\nsix-seven quarters.",
+          "reason": "Analyst context noting lower Q3 license revenue\nalongside investments."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_048",
+          "grade": 1,
+          "quote": "we saw sharp Q3 compression in the margins, right?",
+          "reason": "Analyst question prompting the full-year 20%+ margin reiteration."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q3_056",
+          "quote": "The\none-time provision that we have considered in our books on account of the new\nlabour code. And that's about ₹31 Crs.",
+          "reason": "Explains the one-time\ngratuity provision that lowered PAT rather than operating EBITDA margin."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_083",
+          "quote": "We saw around 300 basis point\nblip quarter on quarter and year on year also.",
+          "reason": "Discusses gross\nprofit margin compression rather than EBITDA margin."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_070",
+          "quote": "So, margin is not my concern right now.\nMargin will happen anywhere.",
+          "reason": "Expresses Arun Jain's willingness to\ninvest in the US rather than stating FY26 margin guidance or Q3 compression\ndrivers."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q09",
+      "query": "How did Intellect Design\nArena's cash and cash equivalents balance move from Q4 FY25 through Q3 FY26, and\nwhat cash-reserve policy and capital-return suggestions were discussed in Q2 and\nQ3 FY26?",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "Intellect Design Arena's cash\nbalance stood at over Rs. 1,000 crore at the end of Q4 FY25, Rs. 976 crore in Q1\nFY26, Rs. 927 crore in Q2 FY26, and rose to Rs. 1,198 crore as of December 2025\n(Q3 FY26). In Q2 FY26, Arun Jain stated the company needs cash for AI\ninvestments and adheres to a risk-management principle of holding six months of\nrevenue in cash (having roughly four-and-a-half months on hand then). In Q3\nFY26, citing the ~Rs. 1,200 crore cash position and ESOP-driven equity dilution,\ninvestors urged management to consider share buybacks instead of dividends.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_003",
+          "grade": 2,
+          "quote": "We closed the year with a cash balance of over Rs.1,000 Crores.",
+          "reason": "Gives the Q4 FY25 ending cash balance of over Rs. 1,000 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_003",
+          "grade": 2,
+          "quote": "Our cash and cash\nequivalents remained robust at ₹ 976 Cr, giving us the confidence to continue\ninvesting",
+          "reason": "Provides Q1 FY26 cash and cash equivalents of Rs. 976\ncrore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_003",
+          "grade": 2,
+          "quote": "Our cash\nand cash equivalents have risen to 927 crore compared to 755 crore in Q2 of last\nyear",
+          "reason": "Provides Q2 FY26 cash and cash equivalents of Rs. 927 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_134",
+          "grade": 2,
+          "quote": "The simple\nprinciple is six months revenue should be cash in the company books as a risk\nmanagement practice.",
+          "reason": "States management's six-month revenue cash\nreserve principle and AI investment need."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_002",
+          "grade": 2,
+          "quote": "Our cash position as of December\n‘25 was ₹1,198 Crs. compared to ₹804 Crs. as of December ’24",
+          "reason": "Provides Q3 FY26 cash position of Rs. 1,198 crore."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_014",
+          "grade": 2,
+          "quote": "My request or suggestion would be\nthat instead of paying it out as dividends, can you please consider buy back\ninternally?",
+          "reason": "Captures investor suggestion in Q3 FY26 to consider\nshare buybacks over dividends given ESOP dilution and cash."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_044",
+          "grade": 2,
+          "quote": "you're already sitting on close\nto ₹1,200 Crs., cash I think you can suggest Mr. Arun a strategy to consider\nbuyback",
+          "reason": "Echoes the buyback recommendation in Q3 FY26 citing the\n~Rs. 1,200 crore cash pile."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_133",
+          "grade": 1,
+          "quote": "How do you look to utilise this cash and cash balance,\nwhich is there and which is likely to grow even further now?",
+          "reason": "Analyst question prompting the Q2 FY26 cash utilisation and reserve policy\nexplanation."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q2_114",
+          "quote": "My 1000 Cr is the cash in the books, but I have a 10,000 Cr of IP\nasset",
+          "reason": "Compares cash on books to IP asset value rather than\ndetailing cash progression or reserve policy."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_003",
+          "quote": "A 23% revenue growth, 33% EBITDA growth, 49%\nadditional cash generation",
+          "reason": "Mentions percentage cash growth rather\nthan absolute cash balances or capital allocation views."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_078",
+          "quote": "Twenty million dollars per year. We’ve been\nspending that amount on Capex investment over the last few years.",
+          "reason": "Covers annual Capex spending rather than cash balances or buyback feedback."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q10",
+      "query": "Compare Intellect Design Arena's\nquarterly new deal wins, digital transformation go-lives, and global deal funnel\nacross Q4 FY25, Q1 FY26, Q2 FY26, and Q3 FY26.",
+      "query_type": "cross_document",
+      "difficulty": "medium",
+      "companies": [
+        "Intellect Design Arena"
+      ],
+      "reference_answer": "In Q4 FY25, Intellect Design Arena onboarded 9 new logos\nand executed 16 go-lives (ending FY25 with 43 new wins and 53 go-lives). In Q1\nFY26, it won 17 new deals and completed 15 digital transformation go-lives, with\nits deal funnel at Rs. 11,300 crore (over Rs. 9,200 crore active). In Q2 FY26,\ndeal wins rose to 18 (including 11 multi-million-dollar destiny deals), go-lives\nincreased to 22, and the global deal funnel crossed Rs. 12,000 crore. In Q3\nFY26, quarterly deal wins fell to 8 (an eight-quarter low, though LTM figures\nreached 53 new customers and 82 digital transformations), which management noted\nwas just a low quarterly count without concern.",
+      "relevant_chunks": [
+        {
+          "chunk_id": "intellect_FY25_Q4_003",
+          "grade": 2,
+          "quote": "Just in Q4, we on\nboarded nine new logos and executed 16 go-lives across geographies",
+          "reason": "Provides Q4 FY25 new logo wins (9) and go-lives (16), plus full-year FY25\ntotals."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_003",
+          "grade": 2,
+          "quote": "we\nwon 17 new deals and went live with 15 digital transformations in Q1.",
+          "reason": "Provides Q1 FY26 deal wins (17), go-lives (15), and deal funnel\n(Rs. 11,300 crore)."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_003",
+          "grade": 2,
+          "quote": "In Q2 of the current financial year, Intellect recorded 18 new deal\nwins, including 11 multi-million-dollar destiny deals.",
+          "reason": "Provides Q2\nFY26 deal wins (18), go-lives (22), and deal funnel (>Rs. 12,000 crore)."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_002",
+          "grade": 2,
+          "quote": "Over the last 12\nmonths, 53 new customers have chosen Intellect's digital stack for their\ntransformation journeys.",
+          "reason": "Provides LTM new customers (53) and\ndigital transformations (82) as of Q3 FY26."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_099",
+          "grade": 2,
+          "quote": "One is we won eight deal this\nquarter which is lowest in eight quarters.",
+          "reason": "Identifies Q3 FY26\nquarterly deal wins at 8, an eight-quarter low."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_102",
+          "grade": 2,
+          "quote": "It is from a count it is low but\nI am right now not concerned like I said Dhruv.",
+          "reason": "Provides\nmanagement's confirmation of the low Q3 deal count and lack of concern."
+        }
+      ],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q1_004",
+          "quote": "we have a\ngood pipeline of close to ₹11,000 crore.",
+          "reason": "Gives a rounded pipeline\nfigure without the quarterly deal wins or go-live counts."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q1_043",
+          "quote": "I see you have added five new logos in\nIndia.",
+          "reason": "Refers only to India logo additions in Q1 rather than global\nquarterly deals and funnel."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_071",
+          "quote": "What portion of the current 12,000 crore funnel is linked to it?",
+          "reason": "Only asks about Purple Fabric's share of the Q2 funnel without providing deal\nor go-live numbers."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q11",
+      "query": "What exact\nstandalone rupee revenue did Purple Fabric generate in H1 FY26 and 9M FY26 as\nreported on Intellect Design Arena's Q2 FY26 and Q3 FY26 earnings calls?",
+      "query_type": "unanswerable",
+      "difficulty": "medium",
+      "companies": [
+        "Intellect\nDesign Arena"
+      ],
+      "reference_answer": "The transcripts do not disclose Purple\nFabric's standalone revenue for H1 FY26 or 9M FY26. In Q2 FY26, when an analyst\nasked for H1 Purple Fabric revenue, Arun Jain stated the company never discloses\nproduct-level data; in Q3 FY26, when asked for 9M Purple Fabric revenue and an\nanalyst's Rs. 19 crore LTM residual calculation, Manish Maakan did not provide\nan interim figure and only reiterated confidence in achieving the full-year\nRs. 200 crore target.",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY26_Q2_046",
+          "quote": "We don’t declare product-wise numbers as a\nstrategy. We never disclose product-level data.",
+          "reason": "Explains\nmanagement's policy against disclosing H1 product-level revenue without giving a\nnumber."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_009",
+          "quote": "Mihir, we are on\ntrack for what we are forecasting for the 200 Crs. number.",
+          "reason": "Responds\nto a 9M revenue question by reiterating the full-year Rs. 200 crore forecast."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q3_070",
+          "quote": "Purple Fabric is embedded\nacross the businesses on wealth, insurance and everything.",
+          "reason": "Addresses an analyst's Rs. 19 crore estimate by citing embedded revenues\nwithout disclosing actual interim revenue."
+        }
+      ]
+    },
+    {
+      "query_id": "cross_q12",
+      "query": "How did Intellect Design Arena's total employee headcount and\nannualised employee attrition rate change from Q4 FY25 through Q3 FY26?",
+      "query_type": "unanswerable",
+      "difficulty": "easy",
+      "companies": [
+        "Intellect\nDesign Arena"
+      ],
+      "reference_answer": "None of Intellect Design Arena's earnings\ncall transcripts from Q4 FY25 through Q3 FY26 report total company-wide employee\nheadcount or annualised employee attrition rates. While management cites certain\nsubsets—such as 140 employees joining via Central1, 1,200 research\nengineers, 3,500 employees using Purple Fabric internally, and 27 senior\nleadership hires—overall headcount and attrition metrics are not disclosed.",
+      "relevant_chunks": [],
+      "hard_negatives": [
+        {
+          "chunk_id": "intellect_FY25_Q4_092",
+          "quote": "These are the objectives of AI, not just the\nheadcount reduction.",
+          "reason": "Discusses AI productivity versus headcount\nreduction qualitatively without stating employee numbers or attrition."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_065",
+          "quote": "1200 research engineers are\nworking, how many companies have 1200 research engineers",
+          "reason": "Mentions\nthe number of research engineers rather than total company headcount or\nattrition rate."
+        },
+        {
+          "chunk_id": "intellect_FY26_Q2_072",
+          "quote": "we\nhave 3,500 people in Intellect using Purple Fabric.",
+          "reason": "States internal\nPurple Fabric users rather than total employee headcount or attrition."
+        }
+      ]
+    }
+  ]
+}

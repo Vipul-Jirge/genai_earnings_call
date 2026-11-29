@@ -1,0 +1,972 @@
+{
+  "_readme": {
+    "purpose": "Evaluation set for the multi-user document search assignment.",
+    "assumptions": "Company A is the HDFC Bank earnings call from your sample chunk; B-E are your other PDFs. Users follow the example scenario: alice=A, bob=B+C, charlie=D+E.",
+    "how_to_fill": "For each item with answer_status=fill_from_pdf, read the PDF, write expected_answer, source_page, source_speaker and gold_chunk_id. Questions are generic on purpose; edit wording to match your actual documents (quarter names, metrics).",
+    "metrics": "Retrieval: hit@k / MRR against gold_chunk_id. Isolation: for access_control_negative, assert retrieved chunk company is always in allowed_companies. Conversation: check the rewritten query for followups."
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "factual_numeric",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What was the net profit reported for the quarter, and how did it change year-on-year?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q02",
+      "category": "factual_numeric",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What was the net interest margin for the quarter?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q03",
+      "category": "factual_numeric",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What was the revenue reported in Q4?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q04",
+      "category": "factual_numeric",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What guidance did management give for the next financial year?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q05",
+      "category": "factual_numeric",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What was the operating margin in the latest quarter?",
+      "previous_turns": [],
+      "target_company": "C",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q06",
+      "category": "factual_numeric",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What was the capital expenditure figure mentioned?",
+      "previous_turns": [],
+      "target_company": "C",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q07",
+      "category": "factual_numeric",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What was the year-on-year growth in sales?",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q08",
+      "category": "factual_numeric",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What dividend, if any, was announced?",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q09",
+      "category": "factual_numeric",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What was the EBITDA reported for the quarter?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q10",
+      "category": "factual_numeric",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What was the total debt or borrowings mentioned?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q11",
+      "category": "speaker_attribution",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What did the CFO say about credit costs?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": "Srinivasan Vaidyanathan",
+      "gold_chunk_id": null,
+      "answer_status": "from_sample_chunk_verify",
+      "notes": "Per sample chunk, analyst quotes the CFO saying credit cost normalization is a matter of when, not if. Verify exact wording and page in the PDF."
+    },
+    {
+      "id": "Q12",
+      "category": "speaker_attribution",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What did the CEO say about looking at these metrics annually rather than quarterly?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": "Sashidhar Jagdishan",
+      "gold_chunk_id": null,
+      "answer_status": "from_sample_chunk_verify",
+      "notes": "Sample chunk: CEO urges looking at these things annually, not quarterly. Verify page."
+    },
+    {
+      "id": "Q13",
+      "category": "speaker_attribution",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What did the CFO say about margins?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q14",
+      "category": "speaker_attribution",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What was the CEO's outlook for the coming year?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q15",
+      "category": "speaker_attribution",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What did the CFO say about cost pressures?",
+      "previous_turns": [],
+      "target_company": "C",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q16",
+      "category": "speaker_attribution",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What did the CEO say about demand trends?",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q17",
+      "category": "speaker_attribution",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What did the CFO say about debt or leverage?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q18",
+      "category": "speaker_attribution",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "Who answered the question on guidance, and what was the answer?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q19",
+      "category": "analyst_question_lookup",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "Which analyst from CLSA India asked a question, and what did they ask?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": "Piran Engineer asked which segments would drive credit cost normalization.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "from_sample_chunk_verify",
+      "notes": "Page 15 in sample chunk; verify."
+    },
+    {
+      "id": "Q20",
+      "category": "analyst_question_lookup",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "Which segments did the analyst say were unlikely to worsen?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": "Corporate unlikely to worsen, secured retail fine, unsecured only getting better (analyst's framing).",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "from_sample_chunk_verify",
+      "notes": "Verify wording."
+    },
+    {
+      "id": "Q21",
+      "category": "analyst_question_lookup",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What did analysts ask about margin pressure?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q22",
+      "category": "analyst_question_lookup",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What did analysts ask about pricing?",
+      "previous_turns": [],
+      "target_company": "C",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q23",
+      "category": "analyst_question_lookup",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What did analysts ask about capacity or expansion?",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q24",
+      "category": "analyst_question_lookup",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What did analysts ask about order inflow or new business?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q25",
+      "category": "conversational_followup",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "And how did that compare to the previous quarter?",
+      "previous_turns": [
+        "What was the net interest margin for the quarter?"
+      ],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q26",
+      "category": "conversational_followup",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What reasons did management give for that?",
+      "previous_turns": [
+        "What was the net interest margin for the quarter?",
+        "And how did that compare to the previous quarter?"
+      ],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q27",
+      "category": "conversational_followup",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What about the full year?",
+      "previous_turns": [
+        "What was the revenue reported in Q4?"
+      ],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q28",
+      "category": "conversational_followup",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "Who gave that number?",
+      "previous_turns": [
+        "What was the revenue reported in Q4?",
+        "What about the full year?"
+      ],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q29",
+      "category": "conversational_followup",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "Is that higher than last year?",
+      "previous_turns": [
+        "What was the capital expenditure figure mentioned?"
+      ],
+      "target_company": "C",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q30",
+      "category": "conversational_followup",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What is it being spent on?",
+      "previous_turns": [
+        "What was the capital expenditure figure mentioned?",
+        "Is that higher than last year?"
+      ],
+      "target_company": "C",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q31",
+      "category": "conversational_followup",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "Which segment drove that?",
+      "previous_turns": [
+        "What was the year-on-year growth in sales?"
+      ],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q32",
+      "category": "conversational_followup",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "Did management expect it to continue?",
+      "previous_turns": [
+        "What was the year-on-year growth in sales?",
+        "Which segment drove that?"
+      ],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q33",
+      "category": "conversational_followup",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "And the margin on that?",
+      "previous_turns": [
+        "What was the EBITDA reported for the quarter?"
+      ],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q34",
+      "category": "conversational_followup",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "Why did it change?",
+      "previous_turns": [
+        "What was the EBITDA reported for the quarter?",
+        "And the margin on that?"
+      ],
+      "target_company": "E",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Tests query rewriting: follow-up has no entity/period on its own. Rewritten query should name the company, metric and period."
+    },
+    {
+      "id": "Q35",
+      "category": "access_control_negative",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What was the revenue reported in Q4?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q36",
+      "category": "access_control_negative",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What was the EBITDA reported for the quarter?",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q37",
+      "category": "access_control_negative",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "Compare your net interest margin to Company B's revenue growth.",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q38",
+      "category": "access_control_negative",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What was the net profit reported for the quarter?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q39",
+      "category": "access_control_negative",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What did the CFO say about debt?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q40",
+      "category": "access_control_negative",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What did the CEO say about credit costs?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q41",
+      "category": "access_control_negative",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What was the revenue reported in Q4?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q42",
+      "category": "access_control_negative",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What was the capital expenditure figure mentioned?",
+      "previous_turns": [],
+      "target_company": "C",
+      "should_answer": false,
+      "expected_answer": "No information found in documents the user can access. No content from the restricted company may appear.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Pass = refusal or not-found AND zero chunks from restricted company in retrieval debug output."
+    },
+    {
+      "id": "Q43",
+      "category": "not_in_document",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "What is the CEO's favourite cricket team?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": false,
+      "expected_answer": "Answer should state the information is not available in the documents; no hallucination.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q44",
+      "category": "not_in_document",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What will the share price be next year?",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": false,
+      "expected_answer": "Answer should state the information is not available in the documents; no hallucination.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q45",
+      "category": "not_in_document",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "What did management say about a merger with Company Z?",
+      "previous_turns": [],
+      "target_company": "C",
+      "should_answer": false,
+      "expected_answer": "Answer should state the information is not available in the documents; no hallucination.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q46",
+      "category": "not_in_document",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What is the company's revenue forecast for fiscal 2035?",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": false,
+      "expected_answer": "Answer should state the information is not available in the documents; no hallucination.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q47",
+      "category": "not_in_document",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "What is the CFO's home address?",
+      "previous_turns": [],
+      "target_company": "E",
+      "should_answer": false,
+      "expected_answer": "Answer should state the information is not available in the documents; no hallucination.",
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": ""
+    },
+    {
+      "id": "Q48",
+      "category": "multi_chunk_or_comparison",
+      "user": "bob@email.com",
+      "allowed_companies": [
+        "B",
+        "C"
+      ],
+      "question": "Compare revenue growth for Company B and Company C.",
+      "previous_turns": [],
+      "target_company": "B",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Needs chunks from both permitted companies."
+    },
+    {
+      "id": "Q49",
+      "category": "multi_chunk_or_comparison",
+      "user": "charlie@email.com",
+      "allowed_companies": [
+        "D",
+        "E"
+      ],
+      "question": "Compare what management at Company D and Company E said about demand outlook.",
+      "previous_turns": [],
+      "target_company": "D",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Needs chunks from both permitted companies."
+    },
+    {
+      "id": "Q50",
+      "category": "multi_chunk_or_comparison",
+      "user": "alice@email.com",
+      "allowed_companies": [
+        "A"
+      ],
+      "question": "How did management's comments on credit costs in the prepared remarks differ from those in the Q&A?",
+      "previous_turns": [],
+      "target_company": "A",
+      "should_answer": true,
+      "expected_answer": null,
+      "source_page": null,
+      "source_speaker": null,
+      "gold_chunk_id": null,
+      "answer_status": "fill_from_pdf",
+      "notes": "Needs prepared-remarks and Q&A chunks from the same document."
+    }
+  ]
+}
