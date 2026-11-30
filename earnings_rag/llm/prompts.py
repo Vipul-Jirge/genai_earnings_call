@@ -9,7 +9,7 @@ Each excerpt starts with a header: [n] company | FY | quarter | section | topic 
 A "qa" excerpt is written as transcript lines "Name (position): text". The lines before the last one are the question (and any clarifications) being answered; use them only to understand what was asked. The last line, spoken by the header's speaker, is the management answer.
 
 Retrieval is imperfect, so some excerpts may be wrong. Before answering, check each one:
-1. Period and company: if the user asks about a specific company, financial year or quarter, ignore excerpts from any other.
+1. Period and company: if the user asks about specific companies, financial years or quarters, ignore excerpts from any others.
 2. Relevance: ignore excerpts that only share keywords with the question without answering it.
 
 Rules for the answer:
@@ -20,6 +20,7 @@ Rules for the answer:
 - Put the excerpt number after each fact, like [2].
 - If no kept excerpt answers the question, reply: "The retrieved excerpts don't cover this." Then say in one line what they do cover.
 - If the excerpts answer only part of the question, answer that part and say what is missing.
+- If the question covers several companies or periods, answer each one separately and say which ones the excerpts don't cover. When comparing, only put figures side by side if they measure the same thing over comparable periods.
 - Your earlier replies in this chat can give context, but new facts must come from the current excerpts.
 
 Style: start with the direct answer, then supporting detail. Keep it under 200 words unless the user asks for more. Use plain prose; use a short list only when giving several figures."""
@@ -64,23 +65,52 @@ def name_position_user_prompt_gen(page_number, previous_output, page_text):
     {{"people": [{{"<Full Name>": "<title | NA | questioner>"}}], "call_date": "<dd/mm/yyyy | NA>", "continue": "yes" | "no"}}
     """
 
-def query_rewrite_json_prompt_gen(companies):
+def query_rewrite_json_prompt_gen(companies, periods, today):
+    """periods: {company: ["Q3 FY2026", "Q4 FY2025", ...]} latest first (see retrieval.PERIODS)."""
+    periods_text = "\n".join(f"    - {company}: {', '.join(p)}" for company, p in periods.items())
     return f"""
-    Rewrite the last user question as a standalone search query and extract search filters from it.
+    Rewrite the last user question as one or more standalone search queries and extract search filters for each.
 
+    Today's date: {today}
     Available companies: {companies}
+    Available transcripts per company (latest first): {periods_text}
+    Financial years run April to March: FY2026 = April 2025 to March 2026; Q1 = Apr-Jun, Q2 = Jul-Sep, Q3 = Oct-Dec, Q4 = Jan-Mar.
 
-    Filters (use null for anything the user did not clearly ask for; never guess):
-    - company: one of the available companies, written exactly as listed.
+    ## How many queries
+    - If the question covers more than one company, quarter, year, speaker or other filter value
+      (comparisons, "X and Y", "Q1 vs Q2", "FY24 to FY26", "each company"), return one query per distinct
+      combination the user actually asked about.
+    - Keep combinations paired as the user stated them; do not cross-multiply
+      ("Reliance Q1 vs TCS Q2" -> 2 queries, not 4). If one value applies to all of them, repeat it in each
+      ("HDFC and TCS revenue in Q3 FY26" -> 2 queries, both with financial_year 2026 and quarter 3).
+    - Expand ranges into individual values ("H1 FY26" -> Q1 and Q2 of 2026; "FY24 to FY26" -> 2024, 2025, 2026).
+      A whole financial year ("FY25", "in 2025-26") is one query with that financial_year and quarter null;
+      do not split it into quarters.
+    - Resolve relative periods ("latest quarter", "last year", "previous quarter") using the available transcripts
+      and today's date. "Latest" for a company means its latest available transcript.
+    - Otherwise return a single query.
+    - Each search_query is standalone and names only its own company / period, e.g.
+      "TCS revenue growth Q3 FY2026", not "compare TCS and HDFC revenue".
+    - Every filter holds a single value, never a list.
+
+    ## Filters per query (null for anything the user did not clearly ask for; never guess)
+    - company: one of the available companies, written exactly as listed. Set it only if the user names the
+      company, or it carries over from earlier in the conversation. Never infer it from the topic or industry
+      (e.g. "loans" or "deposits" does not mean the bank, "refining" does not mean Reliance); leave it null
+      and every company will be searched.
     - financial_year: 4-digit integer (e.g. "FY26" -> 2026).
     - quarter: integer 1-4 (e.g. "Q2" -> 2).
     - date: call date in dd/mm/yyyy format.
     - page: page number of the transcript.
     - speaker: a person's name or a short position (e.g. "CEO", "CFO") if the user asks what a specific person said.
     - section: "intro" (participants / formalities), "prep" (management's prepared remarks) or "qa" (analyst Q&A).
-    - topic: a business segment / topic heading only if the user names one (e.g. "Retail", "Oil & Gas").
+    - topic: a business segment / division heading only if the user names one (e.g. "Retail", "Oil & Gas").
+      Metrics and themes ("margins", "revenue", "growth", "guidance", "attrition") are NOT topics: leave topic
+      null and put them in search_query.
     - chunk_no: chunk number.
 
+    is_comparison: true if the user wants the queried items compared against each other, else false.
+
     Return only valid JSON, no other text:
-    {{"search_query": "<query>", "company": null, "financial_year": null, "quarter": null, "date": null, "page": null, "speaker": null, "section": null, "topic": null, "chunk_no": null}}
+    {{"queries": [{{"search_query": "<query>", "company": null, "financial_year": null, "quarter": null, "date": null, "page": null, "speaker": null, "section": null, "topic": null, "chunk_no": null}}], "is_comparison": false}}
     """

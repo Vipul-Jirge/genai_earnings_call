@@ -1,5 +1,10 @@
 import json
 import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))  # allow running as a plain script
+
 
 import numpy as np
 import voyageai

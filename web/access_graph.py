@@ -3,10 +3,11 @@ Access-controlled version of earnings_rag.pipeline for the web UI.
 
 Same pipeline:  rewrite -> retrieval -> reranker -> generate   (memory per thread_id)
 with company permissions enforced in code, not left to the LLM:
-  - rewrite:   if the question names a company the user may not query, the graph
+  - rewrite:   if any sub-query names a company the user may not query, the graph
                ends in `deny` (no search).
-  - retrieval: searches only the user's companies (or the one they picked in the UI),
-               and drops any hit from another company as a final check.
+  - retrieval: each sub-query searches only its own company, or the user's companies
+               (or the one they picked in the UI), and any hit from another company is
+               dropped as a final check.
 """
 import sys
 import uuid
@@ -17,17 +18,18 @@ ROOT = WEB_DIR.parent
 sys.path.insert(0, str(WEB_DIR))   # web/users.py, regardless of the launch directory
 sys.path.append(str(ROOT))         # earnings_rag package
 
-from users import USERS
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import END, START, StateGraph
+from users import USERS
 
 import earnings_rag.pipeline as pipe
 from earnings_rag.retrieval import (
     COMPANIES,
     drop_intro_and_questioners,
     parse_rewrite,
-    vector_search,
+    vector_search_relaxed,
+    plan_queries,
 )
 
 # Fail at startup, not mid-chat, if users.py names a company that has no embeddings.
@@ -60,17 +62,16 @@ def rewrite(state: State):
     # The rewriter sees every company so it can recognise one the user isn't allowed;
     # access is then checked here in code.
     response = pipe.llm.invoke([
-        SystemMessage(pipe.prompts.query_rewrite_json_prompt_gen(COMPANIES)),
+        SystemMessage(pipe.rewrite_prompt()),
         *state["messages"][-(pipe.MAX_HISTORY + 1):],
     ])
-    search_query, filters = parse_rewrite(response.content, state["messages"][-1].content)
-    if filters.get("company"):
-        filters["company"] = str(filters["company"]).strip().lower()
+    queries, is_comparison = parse_rewrite(response.content, state["messages"][-1].content)
 
-    asked = filters.get("company")
-    denied = asked if asked and asked not in state["allowed_companies"] else None
-    filters = {**filters, **state["filters"]}  # UI-picked company wins
-    return {"search_query": search_query, "search_filters": filters, "denied_company": denied}
+    asked = [q["filters"]["company"] for q in queries if q["filters"].get("company")]
+    denied = sorted({c for c in asked if c not in state["allowed_companies"]})
+    queries, missing = plan_queries(queries, state["filters"])  # UI-picked company wins
+    return {"queries": queries, "is_comparison": is_comparison, "missing": missing,
+            "denied_company": ", ".join(denied) or None}
 
 
 def deny(state: State):
@@ -79,20 +80,24 @@ def deny(state: State):
         f"You don't have access to {state['denied_company']}. You can ask about: {allowed}.")]}
 
 
-def retrieval(state: State):
-    allowed = state["allowed_companies"]
-    filters = dict(state["search_filters"])
+def search_allowed(search_query, filters, allowed):
+    filters = dict(filters)
     company = filters.pop("company", None)
     companies = [company] if company else allowed
 
     if set(companies) == set(COMPANIES):   # no company restriction: one search
-        hits = vector_search(state["search_query"], pipe.N_CANDIDATES, **filters)
+        hits = vector_search_relaxed(search_query, pipe.N_CANDIDATES, **filters)
     else:                                   # vector_search takes one company, so search each and merge
-        hits = [h for c in companies for h in vector_search(state["search_query"], pipe.N_CANDIDATES, company=c, **filters)]
+        hits = [h for c in companies for h in vector_search_relaxed(search_query, pipe.N_CANDIDATES, company=c, **filters)]
         hits = sorted(hits, key=lambda h: h["vector_score"], reverse=True)[:pipe.N_CANDIDATES]
 
     hits = [h for h in hits if h["company"] in allowed]   # final guard
-    return {"chunks": drop_intro_and_questioners(hits)}
+    return drop_intro_and_questioners(hits)
+
+
+def retrieval(state: State):
+    allowed = state["allowed_companies"]
+    return {"candidates": [search_allowed(q["search_query"], q["filters"], allowed) for q in state["queries"]]}
 
 
 def source_label(n, c):

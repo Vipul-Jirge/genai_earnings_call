@@ -1,9 +1,8 @@
 """Web UI for the earnings-call RAG with per-user company access. Run: python web/app.py"""
 import os
 
-from flask import Flask, redirect, render_template, request, session, url_for
-
 import access_graph as rag
+from flask import Flask, redirect, render_template, request, session, url_for
 from users import USERS
 
 app = Flask(__name__)

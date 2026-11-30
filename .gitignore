@@ -2,5 +2,9 @@
 flow_charts/architecture.mmd
 flow_charts/architecture.svg
 __pycache__/
-.gitignore
-.vscode/
+*.py[codz]
+*$py.class
+# Environments
+.env
+.vscode/settings.json
+flow_charts/
