@@ -25,3 +25,4 @@
 - The memory should exclude answers that say "The retrieved excerpts don't cover this."
 - The analysis part in the conversation goes missing; Prompt could be slightly leniant on excerpts not recovered and respond depending on previous responses. (check if it's needed - create scenarios. One with adding numbers has passed.)
 - To retrieve n times chunks, where n is no of files post filters.
+- This causes confusion: for the parts whose answers are in say Q3 quarter, but they're mentioned in the query as Q2, chunks only from Q2 are fetched.

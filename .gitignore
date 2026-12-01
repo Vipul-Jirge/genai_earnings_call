@@ -7,4 +7,5 @@ __pycache__/
 # Environments
 .env
 .vscode/settings.json
-flow_charts/
+flow_charts/RAG system flow (diagrams only).html
+flow_charts/RAG system flow (with open questions).html
