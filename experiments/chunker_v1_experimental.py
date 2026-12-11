@@ -205,7 +205,7 @@ parsed_folder_path = PARSED_DIR
 json_folder_path = CHUNKS_V1_EXPERIMENTAL_DIR
 for folder in os.listdir(parsed_folder_path):
     if not os.path.exists(os.path.join(json_folder_path,folder)):
-        os.mkdir(os.path.join(json_folder_path,folder))
+        os.makedirs(os.path.join(json_folder_path, folder), exist_ok=True)
     for parsed_pdf_file in os.listdir(os.path.join(parsed_folder_path, folder)):
         parsed_pdf_path = os.path.join(parsed_folder_path, folder, parsed_pdf_file)
         json_path = os.path.join(json_folder_path, folder, parsed_pdf_file)

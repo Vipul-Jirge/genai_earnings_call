@@ -24,7 +24,7 @@ data/                   gitignored
 ```
 
 ## Run
-
+Create venv Using Python 3.12.16
 All commands from the repo root, with `GROQ_API_KEY`, `VOYAGE_API_KEY` and `JEV_API_KEY` in `.env`.
 
     pip install -r requirements.txt

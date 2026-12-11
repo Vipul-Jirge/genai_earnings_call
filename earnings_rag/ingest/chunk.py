@@ -12,8 +12,12 @@
 import json
 import os
 import re
+import sys
 import time
+from pathlib import Path
 from typing import Literal
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))  # allow running as a plain script
 
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field

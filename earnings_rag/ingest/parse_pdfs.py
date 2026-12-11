@@ -1,6 +1,10 @@
 import json
 import os
 import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))  # allow running as a plain script
 
 import pymupdf
 
@@ -182,7 +186,7 @@ pdf_folder_path = RAW_DIR
 json_folder_path = PARSED_DIR
 for folder in os.listdir(pdf_folder_path):
     if not os.path.exists(os.path.join(json_folder_path,folder)):
-        os.mkdir(os.path.join(json_folder_path,folder))
+        os.makedirs(os.path.join(json_folder_path, folder), exist_ok=True)
     for pdf_file in os.listdir(os.path.join(pdf_folder_path, folder)):
         pdf_path = os.path.join(pdf_folder_path, folder, pdf_file)
         json_path = f"{os.path.join(json_folder_path, folder, pdf_file).removesuffix('.pdf')}.json"
